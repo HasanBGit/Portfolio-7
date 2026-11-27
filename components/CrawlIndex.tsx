@@ -9,7 +9,7 @@ export default function CrawlIndex() {
     <section aria-label="Summary of Hassan Barmandah's work" className="sr-only">
       <h2>About Hassan Barmandah</h2>
       <p>
-        Hassan Barmandah is an AI engineer and a Software Engineering senior at Umm Al-Qura University in Makkah, Saudi Arabia.
+        Hassan Barmandah is an AI researcher and engineer, and a Software Engineering senior at Umm Al-Qura University in Makkah, Saudi Arabia.
         He builds and evaluates Arabic language models, publishes the research behind them, and leads student teams. He is acting
         Tech Lead at MawHub, a research team lead and board member at NAMAA Community, and Vice President of the R&amp;D Club at
         Umm Al-Qura University.

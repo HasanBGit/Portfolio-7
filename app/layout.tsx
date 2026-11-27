@@ -14,9 +14,9 @@ const body = Instrument_Sans({
 })
 
 const SITE = 'https://hsnb.site'
-const TITLE = 'Hassan Barmandah, AI engineer'
+const TITLE = 'Hassan Barmandah, AI Researcher and Engineer'
 const DESCRIPTION =
-  'Hassan Barmandah, AI engineer and Software Engineering senior at Umm Al-Qura University. Arabic language models, research papers and products.'
+  'AI researcher and engineer, Software Engineering senior at Umm Al-Qura University. Arabic language models, research papers and products.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     siteName: 'Hassan Barmandah',
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Hassan Barmandah, AI engineer' }],
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Hassan Barmandah, AI Researcher and Engineer' }],
   },
   twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION, images: ['/og.png'] },
   robots: { index: true, follow: true },
@@ -58,7 +58,7 @@ const person = {
       alternateName: 'H. Barmandah',
       url: SITE,
       image: `${SITE}/HassanLogo.png`,
-      jobTitle: 'AI engineer',
+      jobTitle: ['AI researcher', 'AI engineer'],
       description: DESCRIPTION,
       alumniOf: { '@type': 'CollegeOrUniversity', name: 'Umm Al-Qura University', url: 'https://uqu.edu.sa' },
       worksFor: [

@@ -1,6 +1,6 @@
 # Hassan Barmandah
 
-> AI engineer and Software Engineering senior at Umm Al-Qura University. Builds and evaluates Arabic language models, publishes the research behind them, and leads student teams.
+> AI researcher and engineer, and Software Engineering senior at Umm Al-Qura University. Builds and evaluates Arabic language models, publishes the research behind them, and leads student teams.
 
 ## Main page
 - [Portfolio](https://hsnb.site/): products, research papers, experience, volunteering and a dated journey. All text is in the page itself.
