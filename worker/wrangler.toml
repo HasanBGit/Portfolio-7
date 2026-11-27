@@ -6,8 +6,8 @@ compatibility_date = "2025-01-01"
 ALLOWED_ORIGIN = "https://hsnb.site"
 
 # Create with: npx wrangler d1 create portfolio-stars
-# then paste the database_id it prints below.
+# the database_id below is this project's own D1 database.
 [[d1_databases]]
 binding = "DB"
 database_name = "portfolio-stars"
-database_id = "REPLACE_WITH_ID_FROM_WRANGLER"
+database_id = "677de59d-003c-4a1f-9cda-097c448b29be"
