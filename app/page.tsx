@@ -12,7 +12,6 @@ import BookInline from '@/components/BookInline'
 const links = [
   { href: 'https://github.com/HasanBGIt', label: 'GitHub' },
   { href: 'https://www.linkedin.com/in/hsnhb/', label: 'LinkedIn' },
-  { href: 'https://www.kaggle.com/hassan45hb', label: 'Kaggle' },
   { href: 'https://huggingface.co/HassanB4', label: 'Hugging Face' },
   { href: 'https://scholar.google.com/citations?hl=en&user=2VzOr0kAAAAJ', label: 'Google Scholar' },
   { href: 'https://x.com/hsn7_k', label: 'X' },

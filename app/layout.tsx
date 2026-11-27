@@ -50,7 +50,6 @@ const person = {
   sameAs: [
     'https://github.com/HasanBGIt',
     'https://www.linkedin.com/in/hsnhb/',
-    'https://www.kaggle.com/hassan45hb',
     'https://huggingface.co/HassanB4',
   ],
 }
