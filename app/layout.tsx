@@ -37,20 +37,50 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 }
 
-// Tells search engines that this page is about one person, so a search for the name can show it properly.
+// Tells search engines and answer engines that this page is about one person, and where else that person is online.
+const personId = `${SITE}/#person`
 const person = {
   '@context': 'https://schema.org',
-  '@type': 'Person',
-  name: 'Hassan Barmandah',
-  url: SITE,
-  jobTitle: 'AI engineer',
-  description: DESCRIPTION,
-  alumniOf: { '@type': 'CollegeOrUniversity', name: 'Umm Al-Qura University' },
-  knowsAbout: ['Arabic language models', 'Natural language processing', 'Retrieval-augmented generation', 'Machine learning'],
-  sameAs: [
-    'https://github.com/HasanBGIt',
-    'https://www.linkedin.com/in/hsnhb/',
-    'https://huggingface.co/HassanB4',
+  '@graph': [
+    {
+      '@type': 'ProfilePage',
+      '@id': `${SITE}/#profile`,
+      url: SITE,
+      name: TITLE,
+      inLanguage: 'en',
+      dateModified: new Date().toISOString(),
+      mainEntity: { '@id': personId },
+    },
+    {
+      '@type': 'Person',
+      '@id': personId,
+      name: 'Hassan Barmandah',
+      alternateName: 'H. Barmandah',
+      url: SITE,
+      image: `${SITE}/HassanLogo.png`,
+      jobTitle: 'AI engineer',
+      description: DESCRIPTION,
+      alumniOf: { '@type': 'CollegeOrUniversity', name: 'Umm Al-Qura University', url: 'https://uqu.edu.sa' },
+      worksFor: [
+        { '@type': 'Organization', name: 'MawHub' },
+        { '@type': 'Organization', name: 'NAMAA Community' },
+      ],
+      knowsAbout: [
+        'Arabic language models',
+        'Arabic NLP',
+        'Retrieval-augmented generation',
+        'LLM evaluation',
+        'Machine learning',
+        'Software engineering',
+      ],
+      sameAs: [
+        'https://github.com/HasanBGIt',
+        'https://www.linkedin.com/in/hsnhb/',
+        'https://huggingface.co/HassanB4',
+        'https://scholar.google.com/citations?hl=en&user=2VzOr0kAAAAJ',
+        'https://x.com/hsn7_k',
+      ],
+    },
   ],
 }
 

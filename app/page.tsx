@@ -7,6 +7,7 @@ import VisitorToast from '@/components/VisitorToast'
 import SkyBackground from '@/components/SkyBackground'
 import JourneyNudge from '@/components/JourneyNudge'
 import AnchorScroll from '@/components/AnchorScroll'
+import CrawlIndex from '@/components/CrawlIndex'
 import BookInline from '@/components/BookInline'
 
 const links = [
@@ -58,6 +59,7 @@ export default function Page() {
       <main>
         <WorkSection />
         <Journey />
+        <CrawlIndex />
         <VisionSection />
 
         <section id="book-section" className="mx-auto max-w-5xl scroll-mt-4 px-[max(1rem,env(safe-area-inset-left))] pb-32 pt-8" aria-labelledby="book">

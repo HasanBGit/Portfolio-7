@@ -3,5 +3,5 @@ import type { MetadataRoute } from 'next'
 export const dynamic = 'force-static'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [{ url: 'https://hsnb.site/', changeFrequency: 'monthly', priority: 1 }]
+  return [{ url: 'https://hsnb.site/', lastModified: new Date(), changeFrequency: 'monthly', priority: 1 }]
 }
