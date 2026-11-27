@@ -310,7 +310,7 @@
       "plain": "An open pipeline that predicts warfarin doses, explains each one, and checks fairness across patient groups.",
       "paper": "https://doi.org/10.3390/ai7100431",
       "code": "https://github.com/HasanBGit/WarfaRisk",
-      "venueLogo": null
+      "venueLogo": "/logos/ai-mdpi.png"
     },
     {
       "id": "warfarisk-jpm",
@@ -322,7 +322,7 @@
       "plain": "A warfarin model can be right on average and still unreliable for some groups of patients.",
       "paper": "https://doi.org/10.3390/jpm16100531",
       "code": "https://github.com/HasanBGit/WarfaRisk",
-      "venueLogo": null
+      "venueLogo": "/logos/jpm.png"
     },
     {
       "id": "haakkim-ieee",
@@ -375,6 +375,14 @@
   ],
   "jobs": [
     {
+      "org": "SMAIL, Specialized Med AI Lab",
+      "logo": "/logos/smail.png",
+      "now": true,
+      "role": "Research fellow",
+      "when": "Nov 2026 to now",
+      "line": "Checks whether CT scan benchmarks miss findings that reports leave out, and re-tests AI models more fairly."
+    },
+    {
       "org": "MawHub",
       "logo": "/logos/mawhub.png",
       "role": "Acting Tech Lead",
@@ -413,14 +421,6 @@
       "when": "Jun 2026 to now",
       "line": "Built a recruiter assistant with 26 tools and a search over 400,000 CVs.",
       "now": true
-    },
-    {
-      "org": "SMAIL, Specialized Med AI Lab",
-      "logo": "/logos/smail.png",
-      "now": true,
-      "role": "Member of Technical Staff, research",
-      "when": "Jun 2026 to now",
-      "line": "Checks whether CT scan benchmarks miss findings that reports leave out, and re-tests AI models more fairly."
     },
     {
       "org": "NAMAA Community",

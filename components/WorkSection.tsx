@@ -47,7 +47,7 @@ function Row({ left, title, top, body, foot, line = true, pad = '' }: { left: Re
 function Mark({ src, alt }: { src: string | null; alt: string }) {
   if (src) {
     // eslint-disable-next-line @next/next/no-img-element
-    return <img src={src} alt={alt} className="h-10 w-24 object-contain object-left" />
+    return <img src={src} alt={alt} className="h-10 w-32 object-contain object-left" />
   }
   return (
     <span className="flex items-center gap-2">

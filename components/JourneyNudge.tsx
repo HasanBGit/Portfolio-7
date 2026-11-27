@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import { stops } from '@/lib/journey'
 
 const KEY = 'hb-nudge'
 const WAIT_MS = 20000
@@ -71,7 +72,7 @@ export default function JourneyNudge() {
       <p id="nudge-h" className="font-display text-lg font-semibold leading-snug">
         Oh, want to see what Hassan did this past year?
       </p>
-      <p className="mt-1 text-sm text-mute">Spoiler: a lot. 75 stops on a 3D path, and he kept the receipts.</p>
+      <p className="mt-1 text-sm text-mute">Spoiler: a lot. {stops.length} stops on a 3D path, and he kept the receipts.</p>
       <div className="mt-3 flex flex-wrap gap-2">
         <button
           type="button"

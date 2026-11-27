@@ -204,6 +204,38 @@
       }
     },
     {
+      "id": "synapse-site",
+      "track": "projects",
+      "title": "Synapse website, first commit",
+      "org": "synapseksa.tech",
+      "date": "2024-12-15",
+      "exact": true,
+      "when": "15 Dec 2024",
+      "summary": "Started the website of the Synapse community. It is still being updated.",
+      "logo": "/logos/synapse.png",
+      "link": "https://synapseksa.tech/",
+      "big": {
+        "value": "141",
+        "label": "commits so far"
+      }
+    },
+    {
+      "id": "kaust-academy-end",
+      "track": "education",
+      "title": "Finished the Advanced AI stage",
+      "org": "KAUST Academy",
+      "date": "2025-02-21",
+      "exact": true,
+      "when": "15 to 21 Feb 2025",
+      "summary": "Completed the Advanced AI program that KAUST runs with NTDP: 40 hours of training in one week.",
+      "logo": "/logos/kaust.png",
+      "link": null,
+      "big": {
+        "value": "40",
+        "label": "hours of Advanced AI training"
+      }
+    },
+    {
       "id": "kaust-rejection",
       "track": "education",
       "title": "Rejected by KAUST, studied its materials",
@@ -220,6 +252,22 @@
       }
     },
     {
+      "id": "al-yamama-2025",
+      "track": "experience",
+      "title": "Platform agent, first Hajj season",
+      "org": "AL-YAMAMA Company",
+      "date": "2025-06-05",
+      "exact": false,
+      "when": "Jun 2025, Hajj 1446 AH",
+      "summary": "Worked on the platform for a month, helping pilgrims move safely and in order.",
+      "logo": "/logos/alyamama.png",
+      "link": null,
+      "big": {
+        "value": "1446 AH",
+        "label": "Hajj season, platform agent"
+      }
+    },
+    {
       "id": "smart-methods",
       "track": "experience",
       "title": "AI and robotics engineer",
@@ -233,6 +281,54 @@
       "big": {
         "value": "4",
         "label": "teams I worked across"
+      }
+    },
+    {
+      "id": "portfolio-site",
+      "track": "projects",
+      "title": "This portfolio goes online at hsnb.site",
+      "org": "hsnb.site",
+      "date": "2025-06-26",
+      "exact": true,
+      "when": "26 Jun 2025, first commit",
+      "summary": "The first version of my portfolio went live on my own domain. This path is its newest rebuild.",
+      "logo": null,
+      "link": "https://hsnb.site/",
+      "big": {
+        "value": "Jun 2025",
+        "label": "This portfolio goes online"
+      }
+    },
+    {
+      "id": "uptrail",
+      "track": "experience",
+      "title": "Data analyst",
+      "org": "Uptrail, London (remote)",
+      "date": "2025-07-01",
+      "exact": false,
+      "when": "Jul 2025",
+      "summary": "Cleaned and analysed real business data with Python, SQL and Excel, and built Tableau and Power BI dashboards.",
+      "logo": "/logos/uptrail.png",
+      "link": null,
+      "big": {
+        "value": "5",
+        "label": "tools: Python, SQL, Excel, Tableau, Power BI"
+      }
+    },
+    {
+      "id": "smart-methods-end",
+      "track": "experience",
+      "title": "Finished the Smart Methods internship",
+      "org": "Smart Methods",
+      "date": "2025-08-14",
+      "exact": false,
+      "when": "Aug 2025",
+      "summary": "Completed eight weeks of training across the mechanical, electronics, software and AI teams.",
+      "logo": "/logos/smartmethods.png",
+      "link": null,
+      "big": {
+        "value": "8",
+        "label": "weeks completed"
       }
     },
     {
@@ -284,6 +380,22 @@
       }
     },
     {
+      "id": "uptrail-end",
+      "track": "experience",
+      "title": "Finished at Uptrail",
+      "org": "Uptrail, London (remote)",
+      "date": "2025-08-31",
+      "exact": false,
+      "when": "Aug 2025",
+      "summary": "Presented the findings to technical and non-technical stakeholders and earned an official recommendation letter.",
+      "logo": "/logos/uptrail.png",
+      "link": "https://drive.google.com/file/d/1MT1BZYHqZcvKfMhM3AVBGndY0aQO_t9o/view",
+      "big": {
+        "value": "1",
+        "label": "recommendation letter"
+      }
+    },
+    {
       "id": "company-search",
       "track": "projects",
       "title": "Looking for a company to host the project",
@@ -300,19 +412,19 @@
       }
     },
     {
-      "id": "haakkim-ra",
+      "id": "rdc-sc-start",
       "track": "experience",
-      "title": "Research assistant, Haakkim literature review",
-      "org": "Umm Al-Qura University",
-      "date": "2025-10-25",
-      "exact": true,
-      "when": "25 Oct 2025",
-      "summary": "I began with a literature review on how LLMs are evaluated. We had no results yet.",
-      "logo": "/logos/haakkim.png",
+      "title": "Vice President, Scientific Committee",
+      "org": "R&D Club, Umm Al-Qura University",
+      "date": "2025-10-01",
+      "exact": false,
+      "when": "Oct 2025",
+      "summary": "Led the committee that plans research workshops, events and project-based learning for students.",
+      "logo": "/logos/rdc.png",
       "link": null,
       "big": {
         "value": "Oct 2025",
-        "label": "Research assistant, literature review first"
+        "label": "Vice President, Scientific Committee"
       }
     },
     {
@@ -332,6 +444,22 @@
       }
     },
     {
+      "id": "haakkim-ra",
+      "track": "experience",
+      "title": "Research assistant, Haakkim literature review",
+      "org": "Umm Al-Qura University",
+      "date": "2025-10-25",
+      "exact": true,
+      "when": "25 Oct 2025",
+      "summary": "I began with a literature review on how LLMs are evaluated. We had no results yet.",
+      "logo": "/logos/haakkim.png",
+      "link": null,
+      "big": {
+        "value": "Oct 2025",
+        "label": "Research assistant, literature review first"
+      }
+    },
+    {
       "id": "lucidya",
       "track": "experience",
       "title": "AI engineer, Quality of Work initiative",
@@ -345,6 +473,22 @@
       "big": {
         "value": "130+",
         "label": "engineers use LuQua"
+      }
+    },
+    {
+      "id": "haakkim-site",
+      "track": "projects",
+      "title": "Haakkim goes online",
+      "org": "haakkim.tech",
+      "date": "2025-11-26",
+      "exact": true,
+      "when": "26 Nov 2025, first commit",
+      "summary": "The public arena where anyone can vote between two Arabic LLM answers, open at haakkim.tech.",
+      "logo": "/logos/haakkim.png",
+      "link": "https://haakkim.tech/",
+      "big": {
+        "value": "11",
+        "label": "Arabic varieties supported"
       }
     },
     {
@@ -364,19 +508,67 @@
       }
     },
     {
-      "id": "lrec-2026",
-      "track": "events",
-      "title": "LREC 2026 in Palma, Spain",
-      "org": "Language Resources and Evaluation Conference",
-      "date": "2026-05-11",
-      "exact": true,
-      "when": "11 to 16 May 2026",
-      "summary": "Both shared-task papers, accepted in March, appeared at LREC. The King Salman Global Academy for Arabic thanked me for my part in the joint task.",
-      "logo": "/logos/namaa.png",
+      "id": "rdc-sc-end",
+      "track": "experience",
+      "title": "Finished as scientific committee VP",
+      "org": "R&D Club, Umm Al-Qura University",
+      "date": "2026-01-31",
+      "exact": false,
+      "when": "Jan 2026",
+      "summary": "Ended the committee role after four months and moved up to Vice President of the club in April.",
+      "logo": "/logos/rdc.png",
       "link": null,
       "big": {
-        "value": "2",
-        "label": "papers at LREC"
+        "value": "4",
+        "label": "months in the committee role"
+      }
+    },
+    {
+      "id": "rcusm",
+      "track": "events",
+      "title": "Presented Saudi-Dialect-ALLaM at RCUSM",
+      "org": "University of Jeddah",
+      "date": "2026-02-08",
+      "exact": true,
+      "when": "8 to 12 Feb 2026",
+      "summary": "Presented my first paper at the First Research Conference for Students of Makkah Region Universities.",
+      "logo": null,
+      "link": "https://rcusm.uj.edu.sa/",
+      "big": {
+        "value": "Feb 2026",
+        "label": "First paper presented"
+      }
+    },
+    {
+      "id": "synapse-deputy",
+      "track": "experience",
+      "title": "Deputy Director, Technical and Development",
+      "org": "Synapse",
+      "date": "2026-03-01",
+      "exact": false,
+      "when": "Mar 2026 to present",
+      "summary": "I lead the technical team of the Synapse community, which builds its website and its platform.",
+      "logo": "/logos/synapse.png",
+      "link": null,
+      "big": {
+        "value": "9",
+        "label": "months leading the technical team"
+      }
+    },
+    {
+      "id": "synapse-end",
+      "track": "experience",
+      "title": "Finished as AI engineer",
+      "org": "Synapse",
+      "date": "2026-03-31",
+      "exact": false,
+      "when": "Mar 2026",
+      "summary": "Left the AI engineer role after six months and moved to lead the technical team.",
+      "logo": "/logos/synapse.png",
+      "link": null,
+      "big": {
+        "value": "6",
+        "label": "months as AI engineer"
       }
     },
     {
@@ -393,6 +585,54 @@
       "big": {
         "value": "8",
         "label": "months as Vice President"
+      }
+    },
+    {
+      "id": "icaire-glossary",
+      "track": "awards",
+      "title": "1st place, AI Glossary Challenge",
+      "org": "ICAIRE, Riyadh",
+      "date": "2026-05-01",
+      "exact": false,
+      "when": "May 2026",
+      "summary": "Won first place and a 3,000 SAR prize with Sawb, which flags where an Arabic LLM answer breaks cultural norms.",
+      "logo": "/logos/icaire.png",
+      "link": "https://github.com/HasanBGit/Sawb",
+      "big": {
+        "value": "3,000",
+        "label": "SAR first-place prize"
+      }
+    },
+    {
+      "id": "sawb",
+      "track": "projects",
+      "title": "Sawb",
+      "org": "ICAIRE hackathon, Track 3",
+      "date": "2026-05-09",
+      "exact": true,
+      "when": "9 May 2026, first commit",
+      "summary": "A detect-then-explain system that flags cultural and ethical violations in Arabic LLM answers, with the explanation in Arabic.",
+      "logo": "/logos/icaire.png",
+      "link": "https://github.com/HasanBGit/Sawb",
+      "big": {
+        "value": "0.96",
+        "label": "macro F1 on validation"
+      }
+    },
+    {
+      "id": "lrec-2026",
+      "track": "events",
+      "title": "LREC 2026 in Palma, Spain",
+      "org": "Language Resources and Evaluation Conference",
+      "date": "2026-05-11",
+      "exact": true,
+      "when": "11 to 16 May 2026",
+      "summary": "Both shared-task papers, accepted in March, appeared at LREC. The King Salman Global Academy for Arabic thanked me for my part in the joint task.",
+      "logo": "/logos/namaa.png",
+      "link": null,
+      "big": {
+        "value": "2",
+        "label": "papers at LREC"
       }
     },
     {
@@ -428,19 +668,19 @@
       }
     },
     {
-      "id": "icaire-glossary",
-      "track": "awards",
-      "title": "1st place, AI Glossary Challenge",
-      "org": "ICAIRE, Riyadh",
-      "date": "2026-05-01",
-      "exact": false,
-      "when": "May 2026",
-      "summary": "Won first place and a 3,000 SAR prize with Sawb, which flags where an Arabic LLM answer breaks cultural norms.",
-      "logo": "/logos/icaire.png",
-      "link": "https://github.com/HasanBGit/Sawb",
+      "id": "rdc-site",
+      "track": "projects",
+      "title": "R&D Club website",
+      "org": "rdcuqu.club",
+      "date": "2026-05-17",
+      "exact": true,
+      "when": "17 May 2026, first commit",
+      "summary": "Built the club's Arabic website and admin dashboard with FastAPI and React: 40 members, 185 form responses and the Athar program site.",
+      "logo": "/logos/rdc.png",
+      "link": "https://rdcuqu.club/",
       "big": {
-        "value": "3,000",
-        "label": "SAR first-place prize"
+        "value": "3,814",
+        "label": "site visits, 1,426 from Athar"
       }
     },
     {
@@ -460,6 +700,38 @@
       }
     },
     {
+      "id": "haakkim-ra-end",
+      "track": "experience",
+      "title": "Finished as Haakkim research assistant",
+      "org": "Umm Al-Qura University",
+      "date": "2026-05-31",
+      "exact": false,
+      "when": "May 2026",
+      "summary": "Handed over a live platform: collected the human votes, built the ranking and co-wrote the paper.",
+      "logo": "/logos/haakkim.png",
+      "link": null,
+      "big": {
+        "value": "1,134",
+        "label": "battles collected"
+      }
+    },
+    {
+      "id": "lucidflow-delivered",
+      "track": "projects",
+      "title": "Delivered LucidFlow, the Quality of Work platform",
+      "org": "Lucidya, graduation project",
+      "date": "2026-05-31",
+      "exact": false,
+      "when": "May 2026",
+      "summary": "Finished our graduation project: the LucidFlow platform with KPI dashboards, risky pull request flags, onboarding, LuQua and the Doc Agent. Seven tools in all.",
+      "logo": "/logos/lucidya.png",
+      "link": "https://www.lucidya.com/blog/how-our-engineers-built-7-ai-tools-that-save-thousands-of-hours",
+      "big": {
+        "value": "7",
+        "label": "AI tools delivered by a team of six"
+      }
+    },
+    {
       "id": "tourism-hackathon",
       "track": "awards",
       "title": "1st place, Tourism Innovation Hackathon",
@@ -473,6 +745,22 @@
       "big": {
         "value": "1st",
         "label": "place in the track"
+      }
+    },
+    {
+      "id": "gsr",
+      "track": "events",
+      "title": "AI engineer, then ambassador",
+      "org": "Global Students Research Conference",
+      "date": "2026-06-11",
+      "exact": true,
+      "when": "11 Jun 2026, folder created",
+      "summary": "Built the AI side of Masar, which turns each attendee's conference journey into a personal story. Became an ambassador in August.",
+      "logo": "/logos/gsr.png",
+      "link": null,
+      "big": {
+        "value": "6",
+        "label": "months with the conference"
       }
     },
     {
@@ -524,6 +812,22 @@
       }
     },
     {
+      "id": "lucidya-end",
+      "track": "experience",
+      "title": "Finished at Lucidya",
+      "org": "Lucidya",
+      "date": "2026-06-30",
+      "exact": false,
+      "when": "Jun 2026",
+      "summary": "Ended the internship after eight months. LuQua stays in production.",
+      "logo": "/logos/lucidya.png",
+      "link": null,
+      "big": {
+        "value": "8",
+        "label": "months at Lucidya"
+      }
+    },
+    {
       "id": "asalah",
       "track": "projects",
       "title": "Asalah",
@@ -540,6 +844,22 @@
       }
     },
     {
+      "id": "first-honors",
+      "track": "awards",
+      "title": "First Honors, three years in a row",
+      "org": "Umm Al-Qura University",
+      "date": "2026-07-06",
+      "exact": true,
+      "when": "6 Jul 2026, transcript date",
+      "summary": "Held First Honors for three consecutive years, with a 3.86 GPA over 141 credit hours.",
+      "logo": "/logos/uqu.png",
+      "link": null,
+      "big": {
+        "value": "3",
+        "label": "years in a row"
+      }
+    },
+    {
       "id": "haakkim-ieee",
       "track": "research",
       "title": "Haakkim, published in IEEE Access",
@@ -553,6 +873,22 @@
       "big": {
         "value": "67",
         "label": "Arabic LLMs ranked"
+      }
+    },
+    {
+      "id": "smail-staff",
+      "track": "events",
+      "title": "Member of Technical Staff",
+      "org": "Specialized Med AI Lab (SMAIL)",
+      "date": "2026-07-08",
+      "exact": true,
+      "when": "8 Jul 2026, folder created",
+      "summary": "Volunteer in SMAIL, a program under SDAIA that links Saudi students with mentors worldwide for AI in healthcare.",
+      "logo": "/logos/smail.png",
+      "link": "https://smail.org.sa/",
+      "big": {
+        "value": "31+",
+        "label": "students in the program"
       }
     },
     {
@@ -588,6 +924,22 @@
       }
     },
     {
+      "id": "lucidya-blog",
+      "track": "awards",
+      "title": "Lucidya published our story",
+      "org": "Lucidya blog",
+      "date": "2026-07-23",
+      "exact": true,
+      "when": "23 Jul 2026",
+      "summary": "The blog tells how six of us built seven AI tools in six months. Docs that took a day now take 5 to 10 minutes.",
+      "logo": "/logos/lucidya.png",
+      "link": "https://www.lucidya.com/blog/how-our-engineers-built-7-ai-tools-that-save-thousands-of-hours",
+      "big": {
+        "value": "2,500",
+        "label": "engineering hours a month saved per 100 engineers, projected"
+      }
+    },
+    {
       "id": "namaa-board",
       "track": "experience",
       "title": "Board member and research team lead",
@@ -601,6 +953,70 @@
       "big": {
         "value": "7",
         "label": "papers in 2026"
+      }
+    },
+    {
+      "id": "masar-end",
+      "track": "experience",
+      "title": "Completed the Masar program",
+      "org": "SANI, Masar program",
+      "date": "2026-08-06",
+      "exact": true,
+      "when": "6 Aug 2026, latest file",
+      "summary": "Completed the AI infrastructure track and its final project.",
+      "logo": "/logos/sani.png",
+      "link": null,
+      "big": {
+        "value": "7",
+        "label": "weeks, 20 Jun to 6 Aug"
+      }
+    },
+    {
+      "id": "day-of-ai",
+      "track": "events",
+      "title": "Instructor, Arabic Localization Workshop",
+      "org": "MIT RAISE Day of AI, at Alfaisal",
+      "date": "2026-08-19",
+      "exact": true,
+      "when": "19 Aug 2026",
+      "summary": "Taught in the workshop and piloted an Arabic AI-literacy curriculum.",
+      "logo": "/logos/alfaisal.png",
+      "link": null,
+      "big": {
+        "value": "Aug 2026",
+        "label": "Arabic AI-literacy curriculum piloted"
+      }
+    },
+    {
+      "id": "alfaisal-end",
+      "track": "experience",
+      "title": "Finished the Alfaisal fellowship",
+      "org": "Alfaisal AI Center",
+      "date": "2026-08-20",
+      "exact": true,
+      "when": "20 Aug 2026",
+      "summary": "Finished the eight-week training. Both papers were published in October.",
+      "logo": "/logos/alfaisal.png",
+      "link": null,
+      "big": {
+        "value": "8",
+        "label": "weeks of training"
+      }
+    },
+    {
+      "id": "kku-end",
+      "track": "experience",
+      "title": "Finished the KKU fellowship",
+      "org": "King Khalid University",
+      "date": "2026-08-20",
+      "exact": true,
+      "when": "20 Aug 2026",
+      "summary": "Finished the fellowship after running the full Sarab evaluation.",
+      "logo": "/logos/kku.png",
+      "link": null,
+      "big": {
+        "value": "5,940",
+        "label": "model replies evaluated"
       }
     },
     {
@@ -633,6 +1049,22 @@
       "big": {
         "value": "20+",
         "label": "mentors in the program"
+      }
+    },
+    {
+      "id": "cohere",
+      "track": "events",
+      "title": "Joined the Cohere community",
+      "org": "Cohere",
+      "date": "2026-09-01",
+      "exact": false,
+      "when": "Sep 2026 to present",
+      "summary": "Member of Cohere as a volunteer.",
+      "logo": "/logos/cohere.png",
+      "link": null,
+      "big": {
+        "value": "3",
+        "label": "months as a member"
       }
     },
     {
@@ -716,6 +1148,22 @@
       }
     },
     {
+      "id": "al-arabiya",
+      "track": "awards",
+      "title": "Covered by Al Arabiya",
+      "org": "Al Arabiya",
+      "date": "2026-10-21",
+      "exact": true,
+      "when": "21 Oct 2026",
+      "summary": "Al Arabiya reported on WarfaRisk, the Saudi system that predicts warfarin doses and shows how far to trust each one.",
+      "logo": null,
+      "link": "https://ara.tv/jabo9",
+      "big": {
+        "value": "Oct 2026",
+        "label": "Al Arabiya covers WarfaRisk"
+      }
+    },
+    {
       "id": "aragenre",
       "track": "research",
       "title": "AraGenre 2026",
@@ -796,531 +1244,19 @@
       }
     },
     {
-      "id": "qiskit-fall-fest",
-      "track": "education",
-      "title": "Qiskit Fall Fest, Quantum Water",
-      "org": "KACST",
-      "date": "2026-11-22",
-      "exact": true,
-      "when": "22 to 23 Nov 2026",
-      "summary": "Two days from zero to Grover's search for the cheapest desalination pump schedule. We checked it against all 32 plans.",
-      "logo": "/logos/qiskit-fall-fest.png",
-      "link": null,
-      "big": {
-        "value": "99.9%",
-        "label": "success after 4 Grover steps, simulated"
-      }
-    },
-    {
-      "id": "al-yamama-2025",
+      "id": "smail-fellow",
       "track": "experience",
-      "title": "Platform agent, first Hajj season",
-      "org": "AL-YAMAMA Company",
-      "date": "2025-06-05",
-      "exact": false,
-      "when": "Jun 2025, Hajj 1446 AH",
-      "summary": "Worked on the platform for a month, helping pilgrims move safely and in order.",
-      "logo": "/logos/alyamama.png",
-      "link": null,
-      "big": {
-        "value": "1446 AH",
-        "label": "Hajj season, platform agent"
-      }
-    },
-    {
-      "id": "synapse-deputy",
-      "track": "experience",
-      "title": "Deputy Director, Technical and Development",
-      "org": "Synapse",
-      "date": "2026-03-01",
-      "exact": false,
-      "when": "Mar 2026 to present",
-      "summary": "I lead the technical team of the Synapse community, which builds its website and its platform.",
-      "logo": "/logos/synapse.png",
-      "link": null,
-      "big": {
-        "value": "9",
-        "label": "months leading the technical team"
-      }
-    },
-    {
-      "id": "gsr",
-      "track": "events",
-      "title": "AI engineer, then ambassador",
-      "org": "Global Students Research Conference",
-      "date": "2026-06-11",
-      "exact": true,
-      "when": "11 Jun 2026, folder created",
-      "summary": "Built the AI side of Masar, which turns each attendee's conference journey into a personal story. Became an ambassador in August.",
-      "logo": "/logos/gsr.png",
-      "link": null,
-      "big": {
-        "value": "6",
-        "label": "months with the conference"
-      }
-    },
-    {
-      "id": "smail-staff",
-      "track": "events",
-      "title": "Member of Technical Staff",
+      "title": "Research fellow",
       "org": "Specialized Med AI Lab (SMAIL)",
-      "date": "2026-07-08",
-      "exact": true,
-      "when": "8 Jul 2026, folder created",
-      "summary": "Volunteer in SMAIL, a program under SDAIA that links Saudi students with mentors worldwide for AI in healthcare.",
+      "date": "2026-11-01",
+      "exact": false,
+      "when": "Nov 2026 to present",
+      "summary": "Checks whether CT scan benchmarks miss findings that reports leave out, and re-tests AI models more fairly.",
       "logo": "/logos/smail.png",
       "link": "https://smail.org.sa/",
       "big": {
-        "value": "31+",
-        "label": "students in the program"
-      }
-    },
-    {
-      "id": "cohere",
-      "track": "events",
-      "title": "Joined the Cohere community",
-      "org": "Cohere",
-      "date": "2026-09-01",
-      "exact": false,
-      "when": "Sep 2026 to present",
-      "summary": "Member of Cohere as a volunteer.",
-      "logo": "/logos/cohere.png",
-      "link": null,
-      "big": {
-        "value": "3",
-        "label": "months as a member"
-      }
-    },
-    {
-      "id": "kaust-academy-end",
-      "track": "education",
-      "title": "Finished the Advanced AI stage",
-      "org": "KAUST Academy",
-      "date": "2025-02-21",
-      "exact": true,
-      "when": "15 to 21 Feb 2025",
-      "summary": "Completed the Advanced AI program that KAUST runs with NTDP: 40 hours of training in one week.",
-      "logo": "/logos/kaust.png",
-      "link": null,
-      "big": {
-        "value": "40",
-        "label": "hours of Advanced AI training"
-      }
-    },
-    {
-      "id": "smart-methods-end",
-      "track": "experience",
-      "title": "Finished the Smart Methods internship",
-      "org": "Smart Methods",
-      "date": "2025-08-14",
-      "exact": false,
-      "when": "Aug 2025",
-      "summary": "Completed eight weeks of training across the mechanical, electronics, software and AI teams.",
-      "logo": "/logos/smartmethods.png",
-      "link": null,
-      "big": {
-        "value": "8",
-        "label": "weeks completed"
-      }
-    },
-    {
-      "id": "synapse-end",
-      "track": "experience",
-      "title": "Finished as AI engineer",
-      "org": "Synapse",
-      "date": "2026-03-31",
-      "exact": false,
-      "when": "Mar 2026",
-      "summary": "Left the AI engineer role after six months and moved to lead the technical team.",
-      "logo": "/logos/synapse.png",
-      "link": null,
-      "big": {
-        "value": "6",
-        "label": "months as AI engineer"
-      }
-    },
-    {
-      "id": "rdc-sc-start",
-      "track": "experience",
-      "title": "Vice President, Scientific Committee",
-      "org": "R&D Club, Umm Al-Qura University",
-      "date": "2025-10-01",
-      "exact": false,
-      "when": "Oct 2025",
-      "summary": "Led the committee that plans research workshops, events and project-based learning for students.",
-      "logo": "/logos/rdc.png",
-      "link": null,
-      "big": {
-        "value": "Oct 2025",
-        "label": "Vice President, Scientific Committee"
-      }
-    },
-    {
-      "id": "rdc-sc-end",
-      "track": "experience",
-      "title": "Finished as scientific committee VP",
-      "org": "R&D Club, Umm Al-Qura University",
-      "date": "2026-01-31",
-      "exact": false,
-      "when": "Jan 2026",
-      "summary": "Ended the committee role after four months and moved up to Vice President of the club in April.",
-      "logo": "/logos/rdc.png",
-      "link": null,
-      "big": {
-        "value": "4",
-        "label": "months in the committee role"
-      }
-    },
-    {
-      "id": "haakkim-ra-end",
-      "track": "experience",
-      "title": "Finished as Haakkim research assistant",
-      "org": "Umm Al-Qura University",
-      "date": "2026-05-31",
-      "exact": false,
-      "when": "May 2026",
-      "summary": "Handed over a live platform: collected the human votes, built the ranking and co-wrote the paper.",
-      "logo": "/logos/haakkim.png",
-      "link": null,
-      "big": {
-        "value": "1,134",
-        "label": "battles collected"
-      }
-    },
-    {
-      "id": "lucidflow-delivered",
-      "track": "projects",
-      "title": "Delivered LucidFlow, the Quality of Work platform",
-      "org": "Lucidya, graduation project",
-      "date": "2026-05-31",
-      "exact": false,
-      "when": "May 2026",
-      "summary": "Finished our graduation project: the LucidFlow platform with KPI dashboards, risky pull request flags, onboarding, LuQua and the Doc Agent. Seven tools in all.",
-      "logo": "/logos/lucidya.png",
-      "link": "https://www.lucidya.com/blog/how-our-engineers-built-7-ai-tools-that-save-thousands-of-hours",
-      "big": {
-        "value": "7",
-        "label": "AI tools delivered by a team of six"
-      }
-    },
-    {
-      "id": "lucidya-end",
-      "track": "experience",
-      "title": "Finished at Lucidya",
-      "org": "Lucidya",
-      "date": "2026-06-30",
-      "exact": false,
-      "when": "Jun 2026",
-      "summary": "Ended the internship after eight months. LuQua stays in production.",
-      "logo": "/logos/lucidya.png",
-      "link": null,
-      "big": {
-        "value": "8",
-        "label": "months at Lucidya"
-      }
-    },
-    {
-      "id": "masar-end",
-      "track": "experience",
-      "title": "Completed the Masar program",
-      "org": "SANI, Masar program",
-      "date": "2026-08-06",
-      "exact": true,
-      "when": "6 Aug 2026, latest file",
-      "summary": "Completed the AI infrastructure track and its final project.",
-      "logo": "/logos/sani.png",
-      "link": null,
-      "big": {
-        "value": "7",
-        "label": "weeks, 20 Jun to 6 Aug"
-      }
-    },
-    {
-      "id": "alfaisal-end",
-      "track": "experience",
-      "title": "Finished the Alfaisal fellowship",
-      "org": "Alfaisal AI Center",
-      "date": "2026-08-20",
-      "exact": true,
-      "when": "20 Aug 2026",
-      "summary": "Finished the eight-week training. Both papers were published in October.",
-      "logo": "/logos/alfaisal.png",
-      "link": null,
-      "big": {
-        "value": "8",
-        "label": "weeks of training"
-      }
-    },
-    {
-      "id": "kku-end",
-      "track": "experience",
-      "title": "Finished the KKU fellowship",
-      "org": "King Khalid University",
-      "date": "2026-08-20",
-      "exact": true,
-      "when": "20 Aug 2026",
-      "summary": "Finished the fellowship after running the full Sarab evaluation.",
-      "logo": "/logos/kku.png",
-      "link": null,
-      "big": {
-        "value": "5,940",
-        "label": "model replies evaluated"
-      }
-    },
-    {
-      "id": "kacst-end",
-      "track": "experience",
-      "title": "KACST internship ends",
-      "org": "KACST",
-      "date": "2026-12-13",
-      "exact": true,
-      "when": "13 Dec 2026, planned",
-      "summary": "The 16-week internship ends on this date, counted from the start date in the approval letter.",
-      "logo": "/logos/kacst.png",
-      "link": null,
-      "big": {
-        "value": "16",
-        "label": "weeks at KACST"
-      }
-    },
-    {
-      "id": "uqu-graduation",
-      "track": "education",
-      "title": "Graduation, expected",
-      "org": "Umm Al-Qura University",
-      "date": "2027-06-01",
-      "exact": false,
-      "when": "Jun 2027, expected",
-      "summary": "Finishing the B.S. in Software Engineering, with First Honors so far.",
-      "logo": "/logos/uqu.png",
-      "link": null,
-      "big": {
-        "value": "3.86",
-        "label": "GPA so far"
-      }
-    },
-    {
-      "id": "synapse-site",
-      "track": "projects",
-      "title": "Synapse website, first commit",
-      "org": "synapseksa.tech",
-      "date": "2024-12-15",
-      "exact": true,
-      "when": "15 Dec 2024",
-      "summary": "Started the website of the Synapse community. It is still being updated.",
-      "logo": "/logos/synapse.png",
-      "link": "https://synapseksa.tech/",
-      "big": {
-        "value": "141",
-        "label": "commits so far"
-      }
-    },
-    {
-      "id": "haakkim-site",
-      "track": "projects",
-      "title": "Haakkim goes online",
-      "org": "haakkim.tech",
-      "date": "2025-11-26",
-      "exact": true,
-      "when": "26 Nov 2025, first commit",
-      "summary": "The public arena where anyone can vote between two Arabic LLM answers, open at haakkim.tech.",
-      "logo": "/logos/haakkim.png",
-      "link": "https://haakkim.tech/",
-      "big": {
-        "value": "11",
-        "label": "Arabic varieties supported"
-      }
-    },
-    {
-      "id": "rdc-site",
-      "track": "projects",
-      "title": "R&D Club website",
-      "org": "rdcuqu.club",
-      "date": "2026-05-17",
-      "exact": true,
-      "when": "17 May 2026, first commit",
-      "summary": "Built the club's Arabic website and admin dashboard with FastAPI and React: 40 members, 185 form responses and the Athar program site.",
-      "logo": "/logos/rdc.png",
-      "link": "https://rdcuqu.club/",
-      "big": {
-        "value": "3,814",
-        "label": "site visits, 1,426 from Athar"
-      }
-    },
-    {
-      "id": "warfarisk-site",
-      "track": "projects",
-      "title": "WarfaRisk website",
-      "org": "warfarisk.com",
-      "date": "2026-11-16",
-      "exact": true,
-      "when": "16 Nov 2026, folder created",
-      "summary": "The landing page of WarfaRisk, which shows a warfarin dose and how far to trust it, open at warfarisk.com.",
-      "logo": "/logos/alfaisal.png",
-      "link": "https://warfarisk.com/",
-      "big": {
-        "value": "6,037",
-        "label": "patients behind the model"
-      }
-    },
-    {
-      "id": "quantum-water",
-      "track": "projects",
-      "title": "Quantum Water",
-      "org": "Qiskit Fall Fest, KACST Academy 32",
-      "date": "2026-11-22",
-      "exact": true,
-      "when": "22 Nov 2026, first commit",
-      "summary": "A free 3D game that teaches Grover's quantum search: when should a desalination plant run its pumps to pay the least? It is simulated, and says so.",
-      "logo": "/logos/academy32.png",
-      "link": "https://quantumwater.hsnb.site/",
-      "big": {
-        "value": "32",
-        "label": "possible plans, searched with Grover"
-      }
-    },
-    {
-      "id": "uptrail",
-      "track": "experience",
-      "title": "Data analyst",
-      "org": "Uptrail, London (remote)",
-      "date": "2025-07-01",
-      "exact": false,
-      "when": "Jul 2025",
-      "summary": "Cleaned and analysed real business data with Python, SQL and Excel, and built Tableau and Power BI dashboards.",
-      "logo": "/logos/uptrail.png",
-      "link": null,
-      "big": {
-        "value": "5",
-        "label": "tools: Python, SQL, Excel, Tableau, Power BI"
-      }
-    },
-    {
-      "id": "uptrail-end",
-      "track": "experience",
-      "title": "Finished at Uptrail",
-      "org": "Uptrail, London (remote)",
-      "date": "2025-08-31",
-      "exact": false,
-      "when": "Aug 2025",
-      "summary": "Presented the findings to technical and non-technical stakeholders and earned an official recommendation letter.",
-      "logo": "/logos/uptrail.png",
-      "link": "https://drive.google.com/file/d/1MT1BZYHqZcvKfMhM3AVBGndY0aQO_t9o/view",
-      "big": {
-        "value": "1",
-        "label": "recommendation letter"
-      }
-    },
-    {
-      "id": "first-honors",
-      "track": "awards",
-      "title": "First Honors, three years in a row",
-      "org": "Umm Al-Qura University",
-      "date": "2026-07-06",
-      "exact": true,
-      "when": "6 Jul 2026, transcript date",
-      "summary": "Held First Honors for three consecutive years, with a 3.86 GPA over 141 credit hours.",
-      "logo": "/logos/uqu.png",
-      "link": null,
-      "big": {
-        "value": "3",
-        "label": "years in a row"
-      }
-    },
-    {
-      "id": "rcusm",
-      "track": "events",
-      "title": "Presented Saudi-Dialect-ALLaM at RCUSM",
-      "org": "University of Jeddah",
-      "date": "2026-02-08",
-      "exact": true,
-      "when": "8 to 12 Feb 2026",
-      "summary": "Presented my first paper at the First Research Conference for Students of Makkah Region Universities.",
-      "logo": null,
-      "link": "https://rcusm.uj.edu.sa/",
-      "big": {
-        "value": "Feb 2026",
-        "label": "First paper presented"
-      }
-    },
-    {
-      "id": "day-of-ai",
-      "track": "events",
-      "title": "Instructor, Arabic Localization Workshop",
-      "org": "MIT RAISE Day of AI, at Alfaisal",
-      "date": "2026-08-19",
-      "exact": true,
-      "when": "19 Aug 2026",
-      "summary": "Taught in the workshop and piloted an Arabic AI-literacy curriculum.",
-      "logo": "/logos/alfaisal.png",
-      "link": null,
-      "big": {
-        "value": "Aug 2026",
-        "label": "Arabic AI-literacy curriculum piloted"
-      }
-    },
-    {
-      "id": "portfolio-site",
-      "track": "projects",
-      "title": "This portfolio goes online at hsnb.site",
-      "org": "hsnb.site",
-      "date": "2025-06-26",
-      "exact": true,
-      "when": "26 Jun 2025, first commit",
-      "summary": "The first version of my portfolio went live on my own domain. This path is its newest rebuild.",
-      "logo": null,
-      "link": "https://hsnb.site/",
-      "big": {
-        "value": "Jun 2025",
-        "label": "This portfolio goes online"
-      }
-    },
-    {
-      "id": "lucidya-blog",
-      "track": "awards",
-      "title": "Lucidya published our story",
-      "org": "Lucidya blog",
-      "date": "2026-07-23",
-      "exact": true,
-      "when": "23 Jul 2026",
-      "summary": "The blog tells how six of us built seven AI tools in six months. Docs that took a day now take 5 to 10 minutes.",
-      "logo": "/logos/lucidya.png",
-      "link": "https://www.lucidya.com/blog/how-our-engineers-built-7-ai-tools-that-save-thousands-of-hours",
-      "big": {
-        "value": "2,500",
-        "label": "engineering hours a month saved per 100 engineers, projected"
-      }
-    },
-    {
-      "id": "al-arabiya",
-      "track": "awards",
-      "title": "Covered by Al Arabiya",
-      "org": "Al Arabiya",
-      "date": "2026-10-21",
-      "exact": true,
-      "when": "21 Oct 2026",
-      "summary": "Al Arabiya reported on WarfaRisk, the Saudi system that predicts warfarin doses and shows how far to trust each one.",
-      "logo": null,
-      "link": "https://ara.tv/jabo9",
-      "big": {
-        "value": "Oct 2026",
-        "label": "Al Arabiya covers WarfaRisk"
-      }
-    },
-    {
-      "id": "sawb",
-      "track": "projects",
-      "title": "Sawb",
-      "org": "ICAIRE hackathon, Track 3",
-      "date": "2026-05-09",
-      "exact": true,
-      "when": "9 May 2026, first commit",
-      "summary": "A detect-then-explain system that flags cultural and ethical violations in Arabic LLM answers, with the explanation in Arabic.",
-      "logo": "/logos/icaire.png",
-      "link": "https://github.com/HasanBGit/Sawb",
-      "big": {
-        "value": "0.96",
-        "label": "macro F1 on validation"
+        "value": "Nov 2026",
+        "label": "Research fellow at SMAIL"
       }
     },
     {
@@ -1353,6 +1289,86 @@
       "big": {
         "value": "1,426",
         "label": "visits to the Athar site"
+      }
+    },
+    {
+      "id": "warfarisk-site",
+      "track": "projects",
+      "title": "WarfaRisk website",
+      "org": "warfarisk.com",
+      "date": "2026-11-16",
+      "exact": true,
+      "when": "16 Nov 2026, folder created",
+      "summary": "The landing page of WarfaRisk, which shows a warfarin dose and how far to trust it, open at warfarisk.com.",
+      "logo": "/logos/alfaisal.png",
+      "link": "https://warfarisk.com/",
+      "big": {
+        "value": "6,037",
+        "label": "patients behind the model"
+      }
+    },
+    {
+      "id": "qiskit-fall-fest",
+      "track": "education",
+      "title": "Qiskit Fall Fest, Quantum Water",
+      "org": "KACST",
+      "date": "2026-11-22",
+      "exact": true,
+      "when": "22 to 23 Nov 2026",
+      "summary": "Two days from zero to Grover's search for the cheapest desalination pump schedule. We checked it against all 32 plans.",
+      "logo": "/logos/qiskit-fall-fest.png",
+      "link": null,
+      "big": {
+        "value": "99.9%",
+        "label": "success after 4 Grover steps, simulated"
+      }
+    },
+    {
+      "id": "quantum-water",
+      "track": "projects",
+      "title": "Quantum Water",
+      "org": "Qiskit Fall Fest, KACST Academy 32",
+      "date": "2026-11-22",
+      "exact": true,
+      "when": "22 Nov 2026, first commit",
+      "summary": "A free 3D game that teaches Grover's quantum search: when should a desalination plant run its pumps to pay the least? It is simulated, and says so.",
+      "logo": "/logos/academy32.png",
+      "link": "https://quantumwater.hsnb.site/",
+      "big": {
+        "value": "32",
+        "label": "possible plans, searched with Grover"
+      }
+    },
+    {
+      "id": "kacst-end",
+      "track": "experience",
+      "title": "KACST internship ends",
+      "org": "KACST",
+      "date": "2026-12-13",
+      "exact": true,
+      "when": "13 Dec 2026, planned",
+      "summary": "The 16-week internship ends on this date, counted from the start date in the approval letter.",
+      "logo": "/logos/kacst.png",
+      "link": null,
+      "big": {
+        "value": "16",
+        "label": "weeks at KACST"
+      }
+    },
+    {
+      "id": "uqu-graduation",
+      "track": "education",
+      "title": "Graduation, expected",
+      "org": "Umm Al-Qura University",
+      "date": "2027-06-01",
+      "exact": false,
+      "when": "Jun 2027, expected",
+      "summary": "Finishing the B.S. in Software Engineering, with First Honors so far.",
+      "logo": "/logos/uqu.png",
+      "link": null,
+      "big": {
+        "value": "3.86",
+        "label": "GPA so far"
       }
     }
   ]
