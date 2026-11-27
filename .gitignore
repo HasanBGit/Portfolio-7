@@ -46,3 +46,6 @@ worker/.dev.vars
 
 # logs
 *.log
+
+# cloudflare
+/.wrangler/
