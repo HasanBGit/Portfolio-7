@@ -1,0 +1,614 @@
+{
+  "projects": [
+    {
+      "id": "mawhub",
+      "title": "MawHub",
+      "tag": "The Talent Hub",
+      "logo": "/logos/mawhub.png",
+      "what": "A hiring company that builds several AI recruitment products. I work there as AI engineer and acting Tech Lead.",
+      "part": "I lead eight interns, approve every pull request and own the releases.",
+      "metric": {
+        "value": "8",
+        "label": "interns I lead"
+      },
+      "links": [],
+      "now": true
+    },
+    {
+      "id": "maw",
+      "title": "Maw",
+      "tag": "Inside MawHub",
+      "parent": "mawhub",
+      "logo": null,
+      "what": "A recruiter assistant that runs roles, applicants and the team from chat, with every change signed off by the user.",
+      "part": "I built it, with 26 tools, caching and guardrails.",
+      "metric": {
+        "value": "84%",
+        "label": "lower cost from caching"
+      },
+      "links": [],
+      "now": true
+    },
+    {
+      "id": "talentpool",
+      "title": "Talent pool",
+      "tag": "Inside MawHub",
+      "parent": "mawhub",
+      "logo": null,
+      "what": "Finds the right candidates in a large CV pool with no embeddings, and gives a reason for each match.",
+      "part": "I built the search and the PDF reading behind it.",
+      "metric": {
+        "value": "400K",
+        "label": "CVs searched in 1.4 seconds"
+      },
+      "links": [],
+      "now": true
+    },
+    {
+      "id": "asalah",
+      "title": "Asalah",
+      "tag": "Public game",
+      "logo": "/logos/alfaisal.png",
+      "what": "A game that tests how well AI image models show Saudi culture, ranked by the votes of players.",
+      "part": "I led it at the Alfaisal AI Center and built the platform.",
+      "metric": {
+        "value": "10",
+        "label": "image models ranked"
+      },
+      "links": [
+        {
+          "label": "asalah.ai",
+          "url": "https://asalah.ai/"
+        }
+      ],
+      "now": true
+    },
+    {
+      "id": "warfarisk",
+      "title": "WarfaRisk",
+      "tag": "Research tool",
+      "logo": "/logos/alfaisal.png",
+      "what": "Suggests a warfarin dose with a range around it, so doctors see how far to trust it.",
+      "part": "I led the dosing work and am first author of both papers.",
+      "metric": {
+        "value": "89.8%",
+        "label": "true doses inside the range"
+      },
+      "links": [
+        {
+          "label": "warfarisk.com",
+          "url": "https://warfarisk.com/"
+        },
+        {
+          "label": "Al Arabiya articles",
+          "url": "https://ara.tv/jabo9"
+        }
+      ],
+      "now": true
+    },
+    {
+      "id": "rdc",
+      "title": "R&D Club website",
+      "tag": "Community site",
+      "logo": "/logos/rdc.png",
+      "what": "The Arabic website and admin dashboard of the research club at Umm Al-Qura University, with its forms.",
+      "part": "I built it with FastAPI and React, and I am Vice President.",
+      "metric": {
+        "value": "3,814",
+        "label": "site visits"
+      },
+      "links": [
+        {
+          "label": "rdcuqu.club",
+          "url": "https://rdcuqu.club/"
+        }
+      ],
+      "now": true
+    },
+    {
+      "id": "synapse",
+      "title": "Synapse website",
+      "tag": "Community site",
+      "logo": "/logos/synapse.png",
+      "what": "The website and platform of the Synapse community, kept up to date by its technical team.",
+      "part": "I lead that technical team as Deputy Director.",
+      "metric": {
+        "value": "141",
+        "label": "commits so far"
+      },
+      "links": [
+        {
+          "label": "synapseksa.tech",
+          "url": "https://synapseksa.tech/"
+        }
+      ],
+      "now": true
+    },
+    {
+      "id": "qow",
+      "title": "LucidFlow",
+      "tag": "Lucidya, graduation project",
+      "logo": "/logos/lucidya.png",
+      "what": "Lucidya's engineering platform: team KPIs, risky pull request flags, onboarding and two AI tools, all in one place.",
+      "part": "Six of us built seven tools in six months. I worked across it.",
+      "metric": {
+        "value": "2,500",
+        "label": "hours a month saved per 100 engineers, projected"
+      },
+      "links": [
+        {
+          "label": "Lucidya blog",
+          "url": "https://www.lucidya.com/blog/how-our-engineers-built-7-ai-tools-that-save-thousands-of-hours"
+        }
+      ],
+      "now": true
+    },
+    {
+      "id": "luqua",
+      "title": "Ask LuQua",
+      "tag": "Inside LucidFlow",
+      "logo": "/logos/lucidya.png",
+      "what": "Answers engineers' questions from Confluence pages and from a service's code, and every answer cites its sources.",
+      "part": "I built it and named it, inside LucidFlow.",
+      "metric": {
+        "value": "130+",
+        "label": "engineers use it"
+      },
+      "links": [],
+      "parent": "qow",
+      "how": "Hybrid search finds the passages, a model streams a cited answer, and code questions walk a graph of functions.",
+      "scale": "Built for repositories of 200+ files, about 5,000 graph nodes, at under two cents a question.",
+      "now": true
+    },
+    {
+      "id": "docagent",
+      "title": "Doc Agent",
+      "tag": "Inside LucidFlow",
+      "logo": "/logos/lucidya.png",
+      "what": "Writes a repository's technical documentation with diagrams, then updates only the sections that a pull request changed.",
+      "part": "I built it inside LucidFlow. Engineers review a draft first.",
+      "metric": {
+        "value": "10 min",
+        "label": "for what took a day"
+      },
+      "links": [],
+      "parent": "qow",
+      "how": "Agents read the code, write each section and diagram, then review them. Pull requests rewrite only changed text.",
+      "scale": "Built for repositories of 50,000+ lines. A small repository takes about 7 minutes and costs under 20 cents.",
+      "now": true
+    },
+    {
+      "id": "haakkim",
+      "title": "Haakkim",
+      "tag": "Public website",
+      "logo": "/logos/haakkim.png",
+      "what": "Anyone can vote between two anonymous Arabic AI answers, and the votes rank which models work best.",
+      "part": "I led it from the first literature review to the live leaderboard.",
+      "metric": {
+        "value": "67",
+        "label": "Arabic AI models ranked"
+      },
+      "links": [
+        {
+          "label": "haakkim.tech",
+          "url": "https://haakkim.tech/"
+        },
+        {
+          "label": "IEEE Access paper",
+          "url": "https://ieeexplore.ieee.org/document/11595788"
+        }
+      ],
+      "now": true
+    },
+    {
+      "id": "quantum",
+      "title": "Quantum Water",
+      "tag": "Free game",
+      "logo": "/logos/academy32.png",
+      "what": "A 3D game that teaches quantum search through one question: when should a water plant run its pumps?",
+      "part": "Built right after the KACST Qiskit Fall Fest, for teaching quantum.",
+      "metric": {
+        "value": "32",
+        "label": "possible plans searched"
+      },
+      "links": [
+        {
+          "label": "quantumwater.hsnb.site",
+          "url": "https://quantumwater.hsnb.site/"
+        }
+      ],
+      "now": false
+    },
+    {
+      "id": "athar",
+      "title": "Athar",
+      "tag": "Research camp site",
+      "logo": "/logos/athar.png",
+      "what": "A three-day research camp site where students register, form teams, present to judges and see the winners.",
+      "part": "I built it for the R&D Club, from sign-in to the judges' scoring.",
+      "metric": {
+        "value": "1,426",
+        "label": "visits from real people"
+      },
+      "links": [
+        {
+          "label": "athar.rdcuqu.club",
+          "url": "https://athar.rdcuqu.club/"
+        }
+      ],
+      "now": false
+    }
+  ],
+  "papers": [
+    {
+      "id": "aragenre",
+      "group": "Workshops and shared tasks",
+      "first": true,
+      "title": "AraGenre 2026",
+      "venue": "ArabicNLP 2026",
+      "when": "24 Oct 2026",
+      "plain": "Trained models scored 0.93 in development and 0.22 on the test. A model with no training held up.",
+      "paper": "https://aclanthology.org/2026.arabicnlp-sharedtasks.33/",
+      "code": "https://github.com/NAMAA-ORG/Aragenre-Definition-Guided-Genre",
+      "venueLogo": "/logos/sigarab.png"
+    },
+    {
+      "id": "dialect-sub2",
+      "group": "Workshops and shared tasks",
+      "first": true,
+      "title": "DialectSentEval 2026, Subtask 2",
+      "venue": "ArabicNLP 2026",
+      "when": "24 Oct 2026",
+      "plain": "Flips a dialect sentence's sentiment. The most complex system lost to a simpler one on the test.",
+      "paper": "https://aclanthology.org/2026.arabicnlp-sharedtasks.182/",
+      "code": "https://github.com/NAMAA-ORG/DialectSentEval-Arabic-Sentiment-Swap",
+      "venueLogo": "/logos/sigarab.png"
+    },
+    {
+      "id": "dialect-sub1",
+      "group": "Workshops and shared tasks",
+      "first": false,
+      "title": "DialectSentEval 2026, Subtask 1",
+      "venue": "ArabicNLP 2026",
+      "when": "24 Oct 2026",
+      "plain": "Tells positive from negative across four Arabic dialects. The best model scored 94.07% macro F1 overall.",
+      "paper": "https://aclanthology.org/2026.arabicnlp-sharedtasks.181/",
+      "code": null,
+      "venueLogo": "/logos/sigarab.png"
+    },
+    {
+      "id": "halluscoring",
+      "group": "Workshops and shared tasks",
+      "first": false,
+      "title": "HalluScoring 2026",
+      "venue": "ArabicNLP 2026",
+      "when": "24 Oct 2026",
+      "plain": "Spots made-up facts in Arabic AI answers with a model that reads question and answer together.",
+      "paper": "https://aclanthology.org/2026.arabicnlp-sharedtasks.141/",
+      "code": "https://github.com/NAMAA-ORG/HalluScoring-Arabic-Hallucination-Detection",
+      "venueLogo": "/logos/sigarab.png"
+    },
+    {
+      "id": "stanceeval",
+      "group": "Workshops and shared tasks",
+      "first": false,
+      "title": "StanceEval 2026",
+      "venue": "ArabicNLP 2026",
+      "when": "24 Oct 2026",
+      "plain": "Finds which side a post takes by showing a frozen model similar examples first.",
+      "paper": "https://aclanthology.org/2026.arabicnlp-sharedtasks.74/",
+      "code": null,
+      "venueLogo": "/logos/sigarab.png"
+    },
+    {
+      "id": "warfarisk-ai",
+      "group": "Journals",
+      "first": true,
+      "title": "WarfaRisk",
+      "venue": "AI (MDPI)",
+      "when": "19 Oct 2026",
+      "plain": "An open pipeline that predicts warfarin doses, explains each one, and checks fairness across patient groups.",
+      "paper": "https://doi.org/10.3390/ai7100431",
+      "code": "https://github.com/HasanBGit/WarfaRisk",
+      "venueLogo": null
+    },
+    {
+      "id": "warfarisk-jpm",
+      "group": "Journals",
+      "first": true,
+      "title": "Beyond Mean Absolute Error",
+      "venue": "Journal of Personalized Medicine",
+      "when": "15 Oct 2026",
+      "plain": "A warfarin model can be right on average and still unreliable for some groups of patients.",
+      "paper": "https://doi.org/10.3390/jpm16100531",
+      "code": "https://github.com/HasanBGit/WarfaRisk",
+      "venueLogo": null
+    },
+    {
+      "id": "haakkim-ieee",
+      "group": "Journals",
+      "first": false,
+      "title": "Haakkim: an arena for ranking Arabic LLMs",
+      "venue": "IEEE Access",
+      "when": "8 Jul 2026",
+      "plain": "A fair way to rank Arabic AI models by what people prefer: 1,134 blind votes, 67 models.",
+      "paper": "https://ieeexplore.ieee.org/document/11595788",
+      "code": null,
+      "venueLogo": "/logos/ieee.png"
+    },
+    {
+      "id": "ketaba-ocr",
+      "group": "Workshops and shared tasks",
+      "first": true,
+      "title": "Ketaba-OCR",
+      "venue": "NakbaNLP at LREC 2026",
+      "when": "11 May 2026",
+      "plain": "Reads handwritten Arabic manuscripts with far less memory, 40 GB down to 8 GB. First on per-line scoring.",
+      "paper": "https://aclanthology.org/2026.nakbanlp-1.21/",
+      "code": "https://github.com/HasanBGit/Ketaba-OCR-LoRA",
+      "venueLogo": "/logos/acl.png"
+    },
+    {
+      "id": "fine-tashkeel",
+      "group": "Workshops and shared tasks",
+      "first": true,
+      "title": "Fine-Tashkeel",
+      "venue": "OSACT7 at LREC 2026",
+      "when": "11 May 2026",
+      "plain": "Adds vowel marks to Arabic speech text. Of 18 models, plain text models beat the multimodal ones.",
+      "paper": "https://aclanthology.org/2026.osact-1.31/",
+      "code": "https://github.com/HasanBGit/KSAA2026-Fine-Tashkeel",
+      "venueLogo": "/logos/acl.png"
+    },
+    {
+      "id": "saudi-dialect-allam",
+      "group": "Preprint",
+      "first": true,
+      "title": "Saudi-Dialect-ALLaM",
+      "venue": "arXiv",
+      "when": "19 Aug 2025",
+      "plain": "A Saudi language model now answers in Saudi dialect: its dialect rate rose from 48% to 84%.",
+      "paper": "https://www.arxiv.org/abs/2508.13525",
+      "code": "https://github.com/HasanBGit/Saudi-Dialect-ALLaM",
+      "venueLogo": "/logos/arxiv.png"
+    }
+  ],
+  "jobs": [
+    {
+      "org": "MawHub",
+      "logo": "/logos/mawhub.png",
+      "role": "Acting Tech Lead",
+      "when": "Oct 2026 to now",
+      "line": "I lead eight interns. I review every pull request and own the releases.",
+      "now": true
+    },
+    {
+      "org": "ICAIRE",
+      "logo": "/logos/icaire.png",
+      "role": "Researcher",
+      "when": "Oct 2026 to now",
+      "line": "Research on how safely AI agents use tools, in Arabic and across several turns.",
+      "now": true
+    },
+    {
+      "org": "KACST",
+      "logo": "/logos/kacst.png",
+      "role": "Research engineer, intern",
+      "when": "23 Aug 2026 to now",
+      "line": "A VR study to reduce motion sickness. I showed it to more than ten visiting groups.",
+      "now": true
+    },
+    {
+      "org": "NAMAA Community",
+      "logo": "/logos/namaa.png",
+      "role": "Board member and research team lead",
+      "when": "Aug 2026 to now",
+      "line": "I lead the team behind seven shared-task papers in 2026 and set its Arabic NLP agenda.",
+      "now": true
+    },
+    {
+      "org": "MawHub",
+      "logo": "/logos/mawhub.png",
+      "role": "AI engineer",
+      "when": "Jun 2026 to now",
+      "line": "Built a recruiter assistant with 26 tools and a search over 400,000 CVs.",
+      "now": true
+    },
+    {
+      "org": "SMAIL, Specialized Med AI Lab",
+      "logo": "/logos/smail.png",
+      "now": true,
+      "role": "Member of Technical Staff, research",
+      "when": "Jun 2026 to now",
+      "line": "Checks whether CT scan benchmarks miss findings that reports leave out, and re-tests AI models more fairly."
+    },
+    {
+      "org": "NAMAA Community",
+      "logo": "/logos/namaa.png",
+      "role": "Researcher",
+      "when": "30 Jan 2026 to Aug 2026",
+      "line": "Built the handwriting, vowel-mark and sentiment systems for the first shared tasks of 2026.",
+      "now": false
+    },
+    {
+      "org": "King Khalid University",
+      "logo": "/logos/kku.png",
+      "role": "Research fellow",
+      "when": "12 Jul to 20 Aug 2026",
+      "line": "Designed Sarab, a benchmark that shows why vision-language models make things up about Arab content.",
+      "now": false
+    },
+    {
+      "org": "Alfaisal AI Center",
+      "logo": "/logos/alfaisal.png",
+      "role": "Undergraduate research fellow",
+      "when": "28 Jun to 20 Aug 2026",
+      "line": "Led Asalah and WarfaRisk, with two first-author journal papers published in October 2026.",
+      "now": false
+    },
+    {
+      "org": "SANI, Masar program",
+      "logo": "/logos/sani.png",
+      "role": "AI infrastructure trainee",
+      "when": "20 Jun to 6 Aug 2026",
+      "line": "Ran AI workloads on Kubernetes. Chosen as one of 60 from over 6,000 applicants.",
+      "now": false
+    },
+    {
+      "org": "Lucidya",
+      "logo": "/logos/lucidya.png",
+      "role": "AI engineer, intern",
+      "when": "17 Nov 2025 to Jun 2026",
+      "line": "Built LuQua and the Doc Agent inside LucidFlow, our graduation project, and worked across the platform.",
+      "now": false
+    },
+    {
+      "org": "AL-YAMAMA Company",
+      "logo": "/logos/alyamama.png",
+      "now": false,
+      "role": "Platform agent, second Hajj season",
+      "when": "May 2026, Hajj 1447 AH",
+      "line": "Back on the platform for a second Hajj season, helping pilgrims move safely and in order."
+    },
+    {
+      "org": "Umm Al-Qura University",
+      "logo": "/logos/uqu.png",
+      "role": "Research assistant",
+      "when": "25 Oct 2025 to May 2026",
+      "line": "Led Haakkim from the first literature review and co-wrote its IEEE Access paper.",
+      "now": false
+    },
+    {
+      "org": "Synapse",
+      "logo": "/logos/synapse.png",
+      "role": "AI engineer",
+      "when": "Oct 2025 to Mar 2026",
+      "line": "Built RAG applications with embeddings, vector search and FastAPI for the Synapse community.",
+      "now": false
+    },
+    {
+      "org": "Uptrail",
+      "logo": "/logos/uptrail.png",
+      "role": "Data analyst, intern",
+      "when": "Jul to Aug 2025",
+      "line": "Cleaned and analysed business data and built dashboards. Earned a recommendation letter.",
+      "now": false
+    },
+    {
+      "org": "Smart Methods",
+      "logo": "/logos/smartmethods.png",
+      "role": "AI and robotics engineer, intern",
+      "when": "Jun to Aug 2025",
+      "line": "Built robots, a vision pipeline and a voice assistant. The company gave me an award.",
+      "now": false
+    },
+    {
+      "org": "AL-YAMAMA Company",
+      "logo": "/logos/alyamama.png",
+      "now": false,
+      "role": "Platform agent, first Hajj season",
+      "when": "Jun 2025, Hajj 1446 AH",
+      "line": "Worked on the platform for a month, helping pilgrims move safely and in order."
+    },
+    {
+      "org": "Ashour Hotel",
+      "logo": null,
+      "role": "Receptionist and English translator, second season",
+      "when": "Jun to Jul 2024, Hajj 1445 AH",
+      "line": "Came back for a second Hajj season in the same role at the hotel.",
+      "now": false
+    },
+    {
+      "org": "Ashour Hotel",
+      "logo": null,
+      "role": "Receptionist and English translator",
+      "when": "Jun 2023, Hajj 1444 AH",
+      "line": "Checked in Hajj pilgrims and translated for English-speaking guests at the hotel.",
+      "now": false
+    }
+  ],
+  "volunteer": [
+    {
+      "org": "Cohere",
+      "logo": "/logos/cohere.png",
+      "role": "Member",
+      "when": "Sep 2026 to now",
+      "line": "Member of the Cohere community, following and trying its open research and models.",
+      "now": true
+    },
+    {
+      "org": "GSR, Global Students Research Conference",
+      "logo": "/logos/gsr.png",
+      "role": "Ambassador",
+      "when": "Aug 2026 to now",
+      "line": "Ambassador of the Global Students Research Conference for students and researchers in Saudi Arabia.",
+      "now": true
+    },
+    {
+      "org": "SMAIL, Specialized Med AI Lab",
+      "logo": "/logos/smail.png",
+      "role": "Member of Technical Staff",
+      "when": "Jun 2026 to now",
+      "line": "A volunteer program under SDAIA linking Saudi students with mentors. I exhibited it at LEAP 2026.",
+      "now": true
+    },
+    {
+      "org": "GSR, Global Students Research Conference",
+      "logo": "/logos/gsr.png",
+      "role": "AI engineer",
+      "when": "Jun 2026 to now",
+      "line": "Built the AI side of Masar, which turns each attendee's journey into a personal story.",
+      "now": true
+    },
+    {
+      "org": "R&D Club, Umm Al-Qura University",
+      "logo": "/logos/rdc.png",
+      "role": "Vice President",
+      "when": "Apr 2026 to now",
+      "line": "I lead the club and built its website. In November we ran Athar, a research camp.",
+      "now": true
+    },
+    {
+      "org": "Synapse",
+      "logo": "/logos/synapse.png",
+      "role": "Deputy Director, Technical and Development",
+      "when": "Mar 2026 to now",
+      "line": "I lead the technical team of the Synapse community and its website and platform.",
+      "now": true
+    },
+    {
+      "org": "R&D Club, Umm Al-Qura University",
+      "logo": "/logos/rdc.png",
+      "role": "Vice President, Scientific Committee",
+      "when": "Oct 2025 to Jan 2026",
+      "line": "Led the committee that plans research workshops, events and project-based learning for students.",
+      "now": false
+    }
+  ],
+  "sides": [
+    {
+      "id": "build",
+      "word": "build",
+      "tab": "projects",
+      "proof": "3 live public platforms: Haakkim, Asalah and the R&D Club. WarfaRisk and LucidFlow are the ones to try."
+    },
+    {
+      "id": "study",
+      "word": "study",
+      "tab": "papers",
+      "proof": "10 peer-reviewed papers, 6 as first author. One system scored 0.93 in development and only 0.22 on the test."
+    },
+    {
+      "id": "run",
+      "word": "run",
+      "tab": "jobs",
+      "proof": "Agents with 26 tools, a search over 400,000 CVs in 1.4 seconds, and GPU scheduling on Kubernetes."
+    },
+    {
+      "id": "help",
+      "word": "help",
+      "tab": "volunteer",
+      "proof": "7 volunteer roles: leading a research club, mentoring students and building for communities."
+    }
+  ]
+}

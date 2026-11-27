@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light, cool ground; one ink; six muted track colours. */
+:root {
+  --ground: #f1f3f5;
+  --panel: #ffffff;
+  --ink: #14181f;
+  --mute: #5d6675;
+  --line: #d5dae1;
+  --t-experience: #2f5bea;
+  --t-education: #0f8a6b;
+  --t-projects: #e4572e;
+  --t-research: #b07d00;
+  --t-awards: #c2305d;
+  --t-events: #0a7f96;
+}
+
+html {
+  background: var(--ground);
+  color: var(--ink);
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 2px solid var(--t-experience);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-group(*) {
+    animation-duration: 240ms;
+    animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes star-glow {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .toast-in { animation: toast-in 240ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .fade-in { animation: fade-in 420ms ease-out both; }
+  .star-glow { animation: star-glow 2.4s ease-in-out infinite; }
+}

@@ -1,34 +1,37 @@
-# My Portfolio Website
+# Hassan's portfolio: the path
 
-Welcome to my personal portfolio website repository!  
-This project presents my professional profile, experience, skills, and projects in a clean, responsive web design.
+A scroll-driven 3D journey (Next.js static export, Tailwind, React Three Fiber). Phones, reduced motion and
+browsers without WebGL get the same content as a plain list.
 
----
+## Run
 
-## About the Project
+```bash
+pnpm install
+cp .env.example .env.local   # set NEXT_PUBLIC_CAL_LINK (and later NEXT_PUBLIC_STARS_API)
+pnpm dev                     # or: pnpm build && pnpm start
+```
 
-This portfolio website serves as a digital resume and project showcase, designed to highlight my skills and experience as a Software and AI Engineer. It features:
+## Edit the content
 
-- Responsive navigation menu  
-- About Me section with skills and profile photo  
-- Projects showcase with descriptions and GitHub links  
-- Resume download section  
-- Contact links to GitHub, LinkedIn, and email  
+Everything on the path lives in `content/journey.json`. Add an entry and the 3D scene and the list both update.
+Entries marked `"placeholder": true` show "number to add" until you give them a real number.
 
-The website is built using **HTML**, **CSS**, and **JavaScript** with icons provided by Font Awesome.
+## Visitor stars
 
----
+Each unique visitor is a star. Without `NEXT_PUBLIC_STARS_API` the page shows sample stars, clearly labelled.
+To go live:
 
-## Screenshot
+```bash
+cd worker && pnpm install
+npx wrangler login
+npx wrangler d1 create portfolio-stars        # paste the printed database_id into wrangler.toml
+pnpm db:init                                  # creates the table
+pnpm deploy                                   # prints the Worker URL
+```
 
-![Portfolio Screenshot](./public/1.png)
+Put that URL in `NEXT_PUBLIC_STARS_API`. The Worker stores a random id, a visit count and a timestamp. No IPs.
 
-*(Replace this image with your preferred screenshot or photo)*
+## Deploy
 
----
-
-## Installation & Usage
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/HsnBGit/portfolio-website.git
+Pushing to `main` builds and publishes `out/` to GitHub Pages (`.github/workflows/deploy.yml`). In the repo settings,
+set Pages source to "GitHub Actions" and add the two variables above.
