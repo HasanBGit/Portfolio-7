@@ -34,7 +34,12 @@ export const metadata: Metadata = {
     images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Hassan Barmandah, AI Researcher and Engineer' }],
   },
   twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION, images: ['/og.png'] },
-  robots: { index: true, follow: true },
+  robots: {
+    index: true,
+    follow: true,
+    // Lets search show a large image preview and full-length snippets.
+    googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
+  },
 }
 
 // Tells search engines and answer engines that this page is about one person, and where else that person is online.
@@ -49,6 +54,7 @@ const person = {
       name: TITLE,
       inLanguage: 'en',
       dateModified: new Date().toISOString(),
+      primaryImageOfPage: { '@type': 'ImageObject', url: `${SITE}/og.png`, width: 1200, height: 630 },
       mainEntity: { '@id': personId },
     },
     {
