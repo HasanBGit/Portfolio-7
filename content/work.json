@@ -125,59 +125,6 @@
       "now": true
     },
     {
-      "id": "qow",
-      "title": "LucidFlow",
-      "tag": "Lucidya, graduation project",
-      "logo": "/logos/lucidya.png",
-      "what": "Lucidya's engineering platform: team KPIs, risky pull request flags, onboarding and two AI tools, all in one place.",
-      "part": "Six of us built seven tools in six months. I worked across it.",
-      "metric": {
-        "value": "2,500",
-        "label": "hours a month saved per 100 engineers, projected"
-      },
-      "links": [
-        {
-          "label": "Lucidya blog",
-          "url": "https://www.lucidya.com/blog/how-our-engineers-built-7-ai-tools-that-save-thousands-of-hours"
-        }
-      ],
-      "now": true
-    },
-    {
-      "id": "luqua",
-      "title": "Ask LuQua",
-      "tag": "Inside LucidFlow",
-      "logo": "/logos/lucidya.png",
-      "what": "Answers engineers' questions from Confluence pages and from a service's code, and every answer cites its sources.",
-      "part": "I built it and named it, inside LucidFlow.",
-      "metric": {
-        "value": "130+",
-        "label": "engineers use it"
-      },
-      "links": [],
-      "parent": "qow",
-      "how": "Hybrid search finds the passages, a model streams a cited answer, and code questions walk a graph of functions.",
-      "scale": "Built for repositories of 200+ files, about 5,000 graph nodes, at under two cents a question.",
-      "now": true
-    },
-    {
-      "id": "docagent",
-      "title": "Doc Agent",
-      "tag": "Inside LucidFlow",
-      "logo": "/logos/lucidya.png",
-      "what": "Writes a repository's technical documentation with diagrams, then updates only the sections that a pull request changed.",
-      "part": "I built it inside LucidFlow. Engineers review a draft first.",
-      "metric": {
-        "value": "10 min",
-        "label": "for what took a day"
-      },
-      "links": [],
-      "parent": "qow",
-      "how": "Agents read the code, write each section and diagram, then review them. Pull requests rewrite only changed text.",
-      "scale": "Built for repositories of 50,000+ lines. A small repository takes about 7 minutes and costs under 20 cents.",
-      "now": true
-    },
-    {
       "id": "haakkim",
       "title": "Haakkim",
       "tag": "Public website",
@@ -236,6 +183,59 @@
           "url": "https://athar.rdcuqu.club/"
         }
       ],
+      "now": false
+    },
+    {
+      "id": "qow",
+      "title": "LucidFlow",
+      "tag": "Lucidya, finished Jun 2026",
+      "logo": "/logos/lucidya.png",
+      "what": "Lucidya's engineering platform: team KPIs, risky pull request flags, onboarding and two AI tools, all in one place.",
+      "part": "Six of us built seven tools in six months. I worked across it.",
+      "metric": {
+        "value": "2,500",
+        "label": "hours a month saved per 100 engineers, projected"
+      },
+      "links": [
+        {
+          "label": "Lucidya blog",
+          "url": "https://www.lucidya.com/blog/how-our-engineers-built-7-ai-tools-that-save-thousands-of-hours"
+        }
+      ],
+      "now": false
+    },
+    {
+      "id": "luqua",
+      "title": "Ask LuQua",
+      "tag": "Inside LucidFlow",
+      "logo": "/logos/lucidya.png",
+      "what": "Answers engineers' questions from Confluence pages and from a service's code, and every answer cites its sources.",
+      "part": "I built it and named it, inside LucidFlow.",
+      "metric": {
+        "value": "130+",
+        "label": "engineers use it"
+      },
+      "links": [],
+      "parent": "qow",
+      "how": "Hybrid search finds the passages, a model streams a cited answer, and code questions walk a graph of functions.",
+      "scale": "Built for repositories of 200+ files, about 5,000 graph nodes, at under two cents a question.",
+      "now": false
+    },
+    {
+      "id": "docagent",
+      "title": "Doc Agent",
+      "tag": "Inside LucidFlow",
+      "logo": "/logos/lucidya.png",
+      "what": "Writes a repository's technical documentation with diagrams, then updates only the sections that a pull request changed.",
+      "part": "I built it inside LucidFlow. Engineers review a draft first.",
+      "metric": {
+        "value": "10 min",
+        "label": "for what took a day"
+      },
+      "links": [],
+      "parent": "qow",
+      "how": "Agents read the code, write each section and diagram, then review them. Pull requests rewrite only changed text.",
+      "scale": "Built for repositories of 50,000+ lines. A small repository takes about 7 minutes and costs under 20 cents.",
       "now": false
     }
   ],
