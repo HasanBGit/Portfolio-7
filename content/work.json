@@ -94,7 +94,7 @@
       "what": "The Arabic website and admin dashboard of the research club at Umm Al-Qura University, with its forms.",
       "part": "I built it with FastAPI and React, and I am Vice President.",
       "metric": {
-        "value": "3,814",
+        "value": "3,815",
         "label": "site visits"
       },
       "links": [
