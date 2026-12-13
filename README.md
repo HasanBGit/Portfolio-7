@@ -48,7 +48,13 @@ pnpm db:init
 pnpm deploy
 ```
 
-Put the Worker's URL in `NEXT_PUBLIC_STARS_API`. The Worker stores a random id, a visit count and a time. It does not store IP addresses.
+Put the Worker's URL in `NEXT_PUBLIC_STARS_API`. The Worker stores a random id, a visit count, a time and the visitor's 2-letter country code (from Cloudflare). It does not store IP addresses or cities. The country code feeds the "Where visitors come from" map. If the database was created before the country column existed, add it once:
+
+```bash
+npx wrangler d1 execute portfolio-stars --remote --file=migrations/0001_country.sql
+```
+
+Visitors recorded before that have no country and are left out of the map until they visit again.
 
 ## Deploy
 

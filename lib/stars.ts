@@ -6,7 +6,8 @@ export type Star = { n: number; visits: number }
 export type Sky = {
   stars: Star[] // every other visitor
   total: number // unique visitors, including you
-  you: Star
+  you: Star & { country?: string } // country is a 2-letter code, missing when unknown
+  countries: Record<string, number> // unique visitors per country code, unknown ones left out
   sample: boolean // true while the other stars are made-up placeholders
 }
 
@@ -26,8 +27,11 @@ function sampleStars(): Star[] {
   }))
 }
 
+// Clearly fake spread for the offline sample.
+const SAMPLE_COUNTRIES: Record<string, number> = { US: 41, DE: 23, GB: 19, IN: 17, FR: 12, BR: 9, JP: 7, EG: 6, AU: 4 }
+
 // One visit is recorded per page load, however many components ask for the sky.
-let cached: Promise<Sky> | null = null
+let cached: Promise<Sky | null> | null = null
 
 async function loadLive(api: string): Promise<Sky> {
   let id = ''
@@ -43,16 +47,17 @@ async function loadLive(api: string): Promise<Sky> {
     body: JSON.stringify({ id }),
   })
   if (!res.ok) throw new Error(String(res.status))
-  const d = (await res.json()) as { you?: Star; stars: Star[]; total: number }
+  const d = (await res.json()) as { you?: Star & { country?: string | null }; stars: Star[]; total: number; countries?: Record<string, number> }
   if (!d.you) throw new Error('ignored') // bots are not counted
-  const you = d.you
-  return { stars: d.stars.filter((x) => x.n !== you.n), total: d.total, you, sample: false }
+  const you = { n: d.you.n, visits: d.you.visits, country: d.you.country || undefined }
+  return { stars: d.stars.filter((x) => x.n !== you.n), total: d.total, you, countries: d.countries ?? {}, sample: false }
 }
 
-function loadSky(): Promise<Sky> {
+// With an API set, a failed call resolves to null: never show made-up data in place of real data.
+function loadSky(): Promise<Sky | null> {
   if (cached) return cached
   if (API) {
-    cached = loadLive(API).catch(() => loadSample())
+    cached = loadLive(API).catch(() => null)
     return cached
   }
   cached = loadSample()
@@ -71,13 +76,18 @@ function loadSample(): Promise<Sky> {
   } catch {
     // Private window or blocked storage: you are a new star this time.
   }
-  return Promise.resolve({ stars: others, total: others.length + 1, you, sample: true })
+  return Promise.resolve({ stars: others, total: others.length + 1, you, countries: SAMPLE_COUNTRIES, sample: true })
+}
+
+// `loading` until the call settles; `failed` when the live API was set but did not answer.
+export function useSkyStatus() {
+  const [state, setState] = useState<{ sky: Sky | null; loading: boolean }>({ sky: null, loading: true })
+  useEffect(() => {
+    loadSky().then((sky) => setState({ sky, loading: false }))
+  }, [])
+  return { sky: state.sky, loading: state.loading, failed: !state.loading && !state.sky }
 }
 
 export function useSky() {
-  const [sky, setSky] = useState<Sky | null>(null)
-  useEffect(() => {
-    loadSky().then(setSky)
-  }, [])
-  return sky
+  return useSkyStatus().sky
 }

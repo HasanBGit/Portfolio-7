@@ -1,0 +1,130 @@
+{
+  "academy32.png": {
+    "ratio": 1.395,
+    "density": 0.169
+  },
+  "acl.png": {
+    "ratio": 1.475,
+    "density": 0.563
+  },
+  "ai-mdpi.png": {
+    "ratio": 1.912,
+    "density": 0.433
+  },
+  "airea.png": {
+    "ratio": 1.0,
+    "density": 0.606
+  },
+  "alfaisal.png": {
+    "ratio": 1.0,
+    "density": 0.814
+  },
+  "alyamama.png": {
+    "ratio": 1.431,
+    "density": 0.234
+  },
+  "arxiv.png": {
+    "ratio": 0.744,
+    "density": 0.225
+  },
+  "athar.png": {
+    "ratio": 0.955,
+    "density": 0.28
+  },
+  "cohere.png": {
+    "ratio": 1.0,
+    "density": 0.557
+  },
+  "gsr.png": {
+    "ratio": 2.319,
+    "density": 0.398
+  },
+  "haakkim.png": {
+    "ratio": 0.997,
+    "density": 0.801
+  },
+  "ibm-quantum.png": {
+    "ratio": 6.809,
+    "density": 0.324
+  },
+  "icaire.png": {
+    "ratio": 0.908,
+    "density": 0.189
+  },
+  "ieee.png": {
+    "ratio": 1.782,
+    "density": 0.225
+  },
+  "jpm.png": {
+    "ratio": 4.213,
+    "density": 0.27
+  },
+  "kacst.png": {
+    "ratio": 0.907,
+    "density": 0.215
+  },
+  "kaust.png": {
+    "ratio": 1.807,
+    "density": 0.132
+  },
+  "kku.png": {
+    "ratio": 1.377,
+    "density": 0.244
+  },
+  "lucidya.png": {
+    "ratio": 6.667,
+    "density": 0.451
+  },
+  "mawhub.png": {
+    "ratio": 7.146,
+    "density": 0.361
+  },
+  "ministry-of-sport.png": {
+    "ratio": 3.239,
+    "density": 0.121
+  },
+  "modelcraft.png": {
+    "ratio": 2.667,
+    "density": 0.16
+  },
+  "namaa.png": {
+    "ratio": 2.099,
+    "density": 0.139
+  },
+  "qiskit-fall-fest.png": {
+    "ratio": 1.0,
+    "density": 0.688
+  },
+  "rdc.png": {
+    "ratio": 1.108,
+    "density": 0.121
+  },
+  "sani.png": {
+    "ratio": 1.382,
+    "density": 0.384
+  },
+  "sigarab.png": {
+    "ratio": 1.0,
+    "density": 0.221
+  },
+  "smail.png": {
+    "ratio": 2.922,
+    "density": 0.224
+  },
+  "smartmethods.png": {
+    "ratio": 0.765,
+    "density": 0.257
+  },
+  "synapse.png": {
+    "ratio": 3.35,
+    "density": 0.089
+  },
+  "uptrail.png": {
+    "ratio": 4.132,
+    "density": 0.249
+  },
+  "uqu.png": {
+    "ratio": 1.168,
+    "density": 0.109
+  }
+}

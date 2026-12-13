@@ -1,4 +1,4 @@
-// Anonymous visitor counter. Stores a random id, a visit count and a timestamp. No IPs, no personal data.
+// Anonymous visitor counter. Stores a random id, a visit count, a timestamp and the visitor's country code. No IPs, no cities.
 
 interface Env {
   DB: D1Database
@@ -30,7 +30,18 @@ const json = (env: Env, req: Request, body: unknown, status = 200) =>
 async function snapshot(env: Env) {
   const { results } = await env.DB.prepare('SELECT n, visits FROM visitors ORDER BY n LIMIT ?').bind(MAX_STARS).all()
   const total = (await env.DB.prepare('SELECT COUNT(*) AS c FROM visitors').first<{ c: number }>())?.c ?? 0
-  return { stars: results as { n: number; visits: number }[], total }
+  const rows = await env.DB.prepare(
+    'SELECT country, COUNT(*) AS c FROM visitors WHERE country IS NOT NULL GROUP BY country',
+  ).all<{ country: string; c: number }>()
+  const countries: Record<string, number> = {}
+  for (const r of rows.results) countries[r.country] = r.c
+  return { stars: results as { n: number; visits: number }[], total, countries }
+}
+
+// Cloudflare sends a 2-letter code; XX (unknown) and T1 (Tor) are stored as null.
+const countryOf = (req: Request): string | null => {
+  const c = String((req as any).cf?.country ?? '').toUpperCase()
+  return /^[A-Z]{2}$/.test(c) && c !== 'XX' && c !== 'T1' ? c : null
 }
 
 export default {
@@ -53,19 +64,29 @@ export default {
       if (!ID.test(id)) return json(env, req, { error: 'bad id' }, 400)
 
       const now = Date.now()
-      const row = await env.DB.prepare('SELECT n, visits, last_visit FROM visitors WHERE id = ?')
+      const country = countryOf(req)
+      const row = await env.DB.prepare('SELECT n, visits, last_visit, country FROM visitors WHERE id = ?')
         .bind(id)
-        .first<{ n: number; visits: number; last_visit: number }>()
+        .first<{ n: number; visits: number; last_visit: number; country: string | null }>()
 
-      let you: { n: number; visits: number }
+      let you: { n: number; visits: number; country: string | null }
       if (!row) {
-        const r = await env.DB.prepare('INSERT INTO visitors (id, visits, last_visit) VALUES (?, 1, ?)').bind(id, now).run()
-        you = { n: Number(r.meta.last_row_id), visits: 1 }
-      } else if (now - row.last_visit > HALF_HOUR) {
-        await env.DB.prepare('UPDATE visitors SET visits = visits + 1, last_visit = ? WHERE id = ?').bind(now, id).run()
-        you = { n: row.n, visits: row.visits + 1 }
+        const r = await env.DB.prepare('INSERT INTO visitors (id, visits, last_visit, country) VALUES (?, 1, ?, ?)')
+          .bind(id, now, country)
+          .run()
+        you = { n: Number(r.meta.last_row_id), visits: 1, country }
       } else {
-        you = { n: row.n, visits: row.visits }
+        // Visitors recorded before the country column get it on their next visit.
+        const keep = row.country ?? country
+        if (now - row.last_visit > HALF_HOUR) {
+          await env.DB.prepare('UPDATE visitors SET visits = visits + 1, last_visit = ?, country = COALESCE(country, ?) WHERE id = ?')
+            .bind(now, country, id)
+            .run()
+          you = { n: row.n, visits: row.visits + 1, country: keep }
+        } else {
+          if (!row.country && country) await env.DB.prepare('UPDATE visitors SET country = ? WHERE id = ?').bind(country, id).run()
+          you = { n: row.n, visits: row.visits, country: keep }
+        }
       }
       const snap = await snapshot(env)
       return json(env, req, { you, ...snap })

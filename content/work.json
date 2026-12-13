@@ -116,12 +116,7 @@
         "value": "141",
         "label": "commits so far"
       },
-      "links": [
-        {
-          "label": "synapseksa.tech",
-          "url": "https://synapseksa.tech/"
-        }
-      ],
+      "links": [],
       "now": true
     },
     {
@@ -375,14 +370,6 @@
   ],
   "jobs": [
     {
-      "org": "SMAIL, Specialized Med AI Lab",
-      "logo": "/logos/smail.png",
-      "now": true,
-      "role": "Research fellow",
-      "when": "Nov 2026 to now",
-      "line": "Checks whether CT scan benchmarks miss findings that reports leave out, and re-tests AI models more fairly."
-    },
-    {
       "org": "MawHub",
       "logo": "/logos/mawhub.png",
       "role": "Acting Tech Lead",
@@ -391,20 +378,12 @@
       "now": true
     },
     {
-      "org": "ICAIRE",
-      "logo": "/logos/icaire.png",
-      "role": "Researcher",
-      "when": "Oct 2026 to now",
-      "line": "Research on how safely AI agents use tools, in Arabic and across several turns.",
-      "now": true
-    },
-    {
       "org": "KACST",
       "logo": "/logos/kacst.png",
       "role": "Research engineer, intern",
-      "when": "23 Aug 2026 to now",
+      "when": "Aug to Dec 2026",
       "line": "A VR study to reduce motion sickness. I showed it to more than ten visiting groups.",
-      "now": true
+      "now": false
     },
     {
       "org": "NAMAA Community",
@@ -426,7 +405,7 @@
       "org": "NAMAA Community",
       "logo": "/logos/namaa.png",
       "role": "Researcher",
-      "when": "30 Jan 2026 to Aug 2026",
+      "when": "Jan 2026 to Aug 2026",
       "line": "Built the handwriting, vowel-mark and sentiment systems for the first shared tasks of 2026.",
       "now": false
     },
@@ -434,56 +413,32 @@
       "org": "King Khalid University",
       "logo": "/logos/kku.png",
       "role": "Research fellow",
-      "when": "12 Jul to 20 Aug 2026",
-      "line": "Designed Sarab, a benchmark that shows why vision-language models make things up about Arab content.",
+      "when": "Jul to Aug 2026",
+      "line": "Designed Sarab with my team, a benchmark that shows why vision-language models make things up about Arab content.",
       "now": false
     },
     {
       "org": "Alfaisal AI Center",
       "logo": "/logos/alfaisal.png",
       "role": "Undergraduate research fellow",
-      "when": "28 Jun to 20 Aug 2026",
+      "when": "Jun to Aug 2026",
       "line": "Led Asalah and WarfaRisk, with two first-author journal papers published in October 2026.",
-      "now": false
-    },
-    {
-      "org": "SANI, Masar program",
-      "logo": "/logos/sani.png",
-      "role": "AI infrastructure trainee",
-      "when": "20 Jun to 6 Aug 2026",
-      "line": "Ran AI workloads on Kubernetes. Chosen as one of 60 from over 6,000 applicants.",
       "now": false
     },
     {
       "org": "Lucidya",
       "logo": "/logos/lucidya.png",
       "role": "AI engineer, intern",
-      "when": "17 Nov 2025 to Jun 2026",
+      "when": "Nov 2025 to Jun 2026",
       "line": "Built LuQua and the Doc Agent inside LucidFlow, our graduation project, and worked across the platform.",
       "now": false
-    },
-    {
-      "org": "AL-YAMAMA Company",
-      "logo": "/logos/alyamama.png",
-      "now": false,
-      "role": "Platform agent, second Hajj season",
-      "when": "May 2026, Hajj 1447 AH",
-      "line": "Back on the platform for a second Hajj season, helping pilgrims move safely and in order."
     },
     {
       "org": "Umm Al-Qura University",
       "logo": "/logos/uqu.png",
       "role": "Research assistant",
-      "when": "25 Oct 2025 to May 2026",
+      "when": "Oct 2025 to May 2026",
       "line": "Led Haakkim from the first literature review and co-wrote its IEEE Access paper.",
-      "now": false
-    },
-    {
-      "org": "Synapse",
-      "logo": "/logos/synapse.png",
-      "role": "AI engineer",
-      "when": "Oct 2025 to Mar 2026",
-      "line": "Built RAG applications with embeddings, vector search and FastAPI for the Synapse community.",
       "now": false
     },
     {
@@ -500,30 +455,6 @@
       "role": "AI and robotics engineer, intern",
       "when": "Jun to Aug 2025",
       "line": "Built robots, a vision pipeline and a voice assistant. The company gave me an award.",
-      "now": false
-    },
-    {
-      "org": "AL-YAMAMA Company",
-      "logo": "/logos/alyamama.png",
-      "now": false,
-      "role": "Platform agent, first Hajj season",
-      "when": "Jun 2025, Hajj 1446 AH",
-      "line": "Worked on the platform for a month, helping pilgrims move safely and in order."
-    },
-    {
-      "org": "Ashour Hotel",
-      "logo": null,
-      "role": "Receptionist and English translator, second season",
-      "when": "Jun to Jul 2024, Hajj 1445 AH",
-      "line": "Came back for a second Hajj season in the same role at the hotel.",
-      "now": false
-    },
-    {
-      "org": "Ashour Hotel",
-      "logo": null,
-      "role": "Receptionist and English translator",
-      "when": "Jun 2023, Hajj 1444 AH",
-      "line": "Checked in Hajj pilgrims and translated for English-speaking guests at the hotel.",
       "now": false
     }
   ],

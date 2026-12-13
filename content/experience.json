@@ -1,0 +1,307 @@
+{
+  "_source": "Rewritten from Hassan's LinkedIn experience section (pasted 14 Dec 2026), plus SANI and Synapse from work.json. Months only. No supervisor names. SMAIL and Fatima fellowships left out on purpose. Volunteering from LinkedIn (14 Dec 2026); AL-YAMAMA, Ashour Hotel and SMAIL left out on purpose. ICAIRE, SANI (Masar) and the Synapse AI engineer role are left out of the experience list on purpose; they stay on the journey.",
+  "groups": [
+    {
+      "org": "MawHub",
+      "logo": "/logos/mawhub.png",
+      "roles": [
+        {
+          "role": "Tech Lead (acting)",
+          "start": "Oct 2026",
+          "end": "Present",
+          "points": [
+            "I lead the technical work on the platform: I coordinate 8 interns, review every pull request, guide architecture decisions and own the releases.",
+            "I built Tal, a video interview product where candidates record answers that are transcribed for the recruiter.",
+            "I set up one AI layer for every model call, with LiteLLM, Langfuse and a privacy gateway, so personal data is removed before any call and usage and cost are tracked per workspace.",
+            "I added monitoring with Prometheus, Alertmanager and Grafana, and CI/CD on self-hosted runners with automatic deploys, database backups and health checks."
+          ]
+        },
+        {
+          "role": "AI engineer",
+          "start": "Aug 2026",
+          "end": "Oct 2026",
+          "points": [
+            "I built Maw, a recruiter agent that runs roles and applicants from chat with 26 tools. The user approves every action on a signed card before it runs.",
+            "Prompt caching cut its running cost by 84%: 89% of tokens come from the cache, long CVs use 56% fewer tokens, and 98% of tasks succeed.",
+            "I built the Talent Pool: keyword and contextual search over 400K+ CVs with no embeddings. It scores 0.81 nDCG@10 on 40 test requests and answers in 1.4 seconds on average.",
+            "I built the CV reader (PDF text plus OCR): 0.7 seconds for a text PDF, 1.3 for a scanned one. A privacy gateway removes 95.1% of names in a 500-CV test before any model sees them."
+          ]
+        }
+      ]
+    },
+    {
+      "org": "NAMAA Community",
+      "logo": "/logos/namaa.png",
+      "roles": [
+        {
+          "role": "Board member and research team lead",
+          "start": "Aug 2026",
+          "end": "Present",
+          "points": [
+            "I lead the research team behind 7 papers in 2026, 2 at LREC and 5 at the ArabicNLP shared tasks, and I led 3 of them myself.",
+            "Ketaba-OCR: a LoRA vision-language model cut GPU memory from 40 GB to 8 GB and placed 1st per line (character error rate 0.0819), 3rd overall.",
+            "ArabicNLP 2026: 3rd of 18 on AraGenre, 3rd of 7 on HalluScoring and 3rd on StanceEval Track 1.",
+            "One result I keep in mind: strong development scores did not carry to the test set (0.93 against 0.22 on AraGenre)."
+          ],
+          "links": [
+            {
+              "label": "Ketaba-OCR paper",
+              "url": "https://aclanthology.org/2026.nakbanlp-1.21/"
+            },
+            {
+              "label": "Model",
+              "url": "https://huggingface.co/HassanB4/Ketaba-OCR-LoRA"
+            }
+          ]
+        },
+        {
+          "role": "Researcher",
+          "start": "Jan 2026",
+          "end": "Aug 2026",
+          "points": [
+            "I built Arabic OCR, handwriting recognition and speech diacritization systems for the LREC 2026 shared tasks.",
+            "I benchmarked 18+ models, built ensembles, and fine-tuned with LoRA, QLoRA and 4-bit quantization to fit on less GPU memory."
+          ]
+        }
+      ]
+    },
+    {
+      "org": "KACST",
+      "logo": "/logos/kacst.png",
+      "roles": [
+        {
+          "role": "AI engineer, intern",
+          "start": "Aug 2026",
+          "end": "Dec 2026",
+          "points": [
+            "I reviewed research on early discomfort detection, then built a new simulated 3D environment and a user-comfort effect as GPU shaders in a real-time engine.",
+            "I presented the work to 10+ visiting groups over 7 weeks.",
+            "At Qiskit Fall Fest 2026 I learned Qiskit in two days and used Grover search to find the cheapest pump schedule for a desalination plant: 99.9% success after 4 steps in simulation. I turned it into Quantum Water, a free browser game in English and Arabic."
+          ],
+          "links": [
+            {
+              "label": "Quantum Water",
+              "url": "https://quantumwater.hsnb.site/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org": "King Khalid University",
+      "logo": "/logos/kku.png",
+      "roles": [
+        {
+          "role": "Research fellow",
+          "start": "Jul 2026",
+          "end": "Sep 2026",
+          "points": [
+            "We designed Sarab, an Arabic benchmark for visual hallucination: 5 modes, 465 images and 990 tasks per model.",
+            "We built the evaluation pipeline and a human review tool, and ran 6 models from 6 families: 5,940 replies in all.",
+            "Models followed a wrong caption on 31 to 75% of false items, and the two Arabic-centric models said yes 77 to 91% of the time."
+          ]
+        }
+      ]
+    },
+    {
+      "org": "Alfaisal AI Center",
+      "logo": "/logos/alfaisal.png",
+      "roles": [
+        {
+          "role": "Undergraduate research fellow",
+          "start": "Jun 2026",
+          "end": "Sep 2026",
+          "points": [
+            "I led Asalah: 10 image models, 142 Saudi cultural photos and 2,840 generated images, ranked by skill-weighted votes. I built it as a public platform (Django REST, React, PostgreSQL).",
+            "I led the WarfaRisk dosing work on 6,037 patients. Its ranges held the true dose 89.8% of the time, against 24.9% for a deep ensemble.",
+            "I am first author of two MDPI papers from it, both published in Oct 2026, and Al Arabiya covered WarfaRisk."
+          ],
+          "links": [
+            {
+              "label": "asalah.ai",
+              "url": "https://asalah.ai/"
+            },
+            {
+              "label": "Al Arabiya",
+              "url": "https://ara.tv/jabo9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org": "Lucidya",
+      "logo": "/logos/lucidya.png",
+      "roles": [
+        {
+          "role": "AI engineer, intern",
+          "start": "Nov 2025",
+          "end": "Jun 2026",
+          "points": [
+            "I built Ask LuQua, an agentic RAG system over Confluence and the codebase. It is in production and 130+ engineers at Lucidya use it.",
+            "It finds code through a graph of the code's structure and hybrid search, and every streamed answer goes through citation checks and quality scoring. Our multi-agent docs pipeline cut writing a repository's docs from a day to 5 to 10 minutes.",
+            "I built REST APIs, background jobs (Django Ninja, Celery, Redis) and the React frontend for LucidFlow, with Qdrant search and AWS Bedrock models.",
+            "I was on the six-person team behind 7 AI tools, projected to save 2,500 hours a month per 100 engineers. Lucidya wrote about it on its blog."
+          ],
+          "links": [
+            {
+              "label": "Lucidya blog",
+              "url": "https://www.lucidya.com/blog/how-our-engineers-built-7-ai-tools-that-save-thousands-of-hours"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org": "Umm Al-Qura University",
+      "logo": "/logos/uqu.png",
+      "roles": [
+        {
+          "role": "Research assistant",
+          "start": "Oct 2025",
+          "end": "May 2026",
+          "points": [
+            "I led Haakkim end to end, from data collection and annotation guidelines to the public leaderboard for Arabic LLMs.",
+            "I collected 1,134 human-preference battles across 67 LLMs and 11 Arabic varieties, and built the Django REST and PostgreSQL backend.",
+            "I built the Bradley-Terry ranking with weighted sampling and bootstrap confidence intervals, and co-wrote the IEEE Access paper."
+          ],
+          "links": [
+            {
+              "label": "haakkim.tech",
+              "url": "https://haakkim.tech/"
+            },
+            {
+              "label": "Dataset",
+              "url": "https://huggingface.co/datasets/Haakkim/Haakkim-1.0v"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "org": "Uptrail",
+      "logo": "/logos/uptrail.png",
+      "roles": [
+        {
+          "role": "Data analyst, intern",
+          "start": "Jul 2025",
+          "end": "Aug 2025",
+          "points": [
+            "I cleaned and checked real business data with Python, SQL, Excel and Pandas, and wrote SQL that answered the stakeholders' questions.",
+            "I presented the findings in Tableau dashboards and earned an official recommendation letter."
+          ]
+        }
+      ]
+    },
+    {
+      "org": "Smart Methods",
+      "logo": "/logos/smartmethods.png",
+      "roles": [
+        {
+          "role": "AI and robotics engineer, intern",
+          "start": "Jun 2025",
+          "end": "Aug 2025",
+          "points": [
+            "I built robots with Arduino, ESP32 and ROS2, an OpenCV vision pipeline, and a voice assistant (speech to text, a language model, text to speech).",
+            "I worked across the mechanical, electronics, software and AI teams, and received an award from Smart Methods at the end."
+          ]
+        }
+      ]
+    }
+  ],
+  "volunteering": [
+    {
+      "org": "Synapse",
+      "logo": "/logos/synapse.png",
+      "roles": [
+        {
+          "role": "Deputy Director, Technical and Development",
+          "start": "Mar 2026",
+          "end": "Present",
+          "points": [
+            "I lead the technical team of the Synapse community, which builds its website and its platform."
+          ]
+        }
+      ]
+    },
+    {
+      "org": "R&D Club, Umm Al-Qura University",
+      "logo": "/logos/rdc.png",
+      "roles": [
+        {
+          "role": "Vice President",
+          "start": "Apr 2026",
+          "end": "Present",
+          "points": [
+            "I help run the club and built its Arabic website and admin dashboard with FastAPI and React: 40 members and 185 form responses.",
+            "The club ran Athar, a three-day research program in Makkah where student teams presented projects to faculty judges."
+          ],
+          "links": [
+            {
+              "label": "rdcuqu.club",
+              "url": "https://rdcuqu.club/"
+            }
+          ]
+        },
+        {
+          "role": "Vice President, Scientific Committee",
+          "start": "Oct 2025",
+          "end": "Jan 2026",
+          "points": [
+            "I led the committee that plans research workshops, events and project-based learning for students."
+          ]
+        }
+      ]
+    },
+    {
+      "org": "Cohere",
+      "logo": "/logos/cohere.png",
+      "roles": [
+        {
+          "role": "Member",
+          "start": "Sep 2026",
+          "end": "Present",
+          "points": [
+            "I am a volunteer member of the Cohere community."
+          ]
+        }
+      ]
+    },
+    {
+      "org": "Global Students Research Conference",
+      "logo": "/logos/gsr.png",
+      "roles": [
+        {
+          "role": "Ambassador",
+          "start": "Aug 2026",
+          "end": "Oct 2026",
+          "points": [
+            "I represented the conference to students as an ambassador."
+          ]
+        },
+        {
+          "role": "AI engineer",
+          "start": "Jun 2026",
+          "end": "Aug 2026",
+          "points": [
+            "I built the AI side of Masar, which turns each attendee's conference journey into a personal story."
+          ]
+        }
+      ]
+    },
+    {
+      "org": "Ministry of Sport",
+      "logo": "/logos/ministry-of-sport.png",
+      "roles": [
+        {
+          "role": "Volunteer",
+          "start": "Oct 2024",
+          "end": "Oct 2024",
+          "points": [
+            "A community initiative with the Holy Makkah Municipality that removed graffiti across the city, with over 100 volunteers."
+          ]
+        }
+      ]
+    }
+  ]
+}

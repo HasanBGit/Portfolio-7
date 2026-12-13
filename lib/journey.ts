@@ -16,7 +16,7 @@ export type Stop = {
   big: { value: string; label: string; placeholder?: boolean }
 }
 
-export type Pivot = { after: string; label: string; when: string }
+export type Pivot = { date: string; label: string; when: string } // date: ISO day, places it on the line
 
 export const TRACKS: { key: Track; label: string }[] = [
   { key: 'experience', label: 'Experience' },
@@ -41,7 +41,5 @@ export const linkLabel = (url: string) => {
   return host
 }
 
-export const stopById = (id: string) => stops.find((s) => s.id === id)
-
-/** Take the visitor to a stop on the path (or in the list), whatever category is chosen now. */
-export const goToStop = (id: string) => window.dispatchEvent(new CustomEvent('goto-stop', { detail: id }))
+/** Month and year only: "13 Dec 2026, planned" and "15 to 21 Feb 2025" both show as the month. */
+export const shownWhen = (when: string) => when.replace(/,.*$/, '').replace(/^\d{1,2}( to \d{1,2})? /, '')

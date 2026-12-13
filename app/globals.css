@@ -2,70 +2,121 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Light, cool ground; one ink; six muted track colours. */
+/*
+  White page, near-black ink, one grey for secondary text. Colour is saved for the things people
+  should notice: numbers and tags take a category colour, each one AA on white.
+*/
 :root {
-  --ground: #f1f3f5;
+  --ground: #ffffff;
   --panel: #ffffff;
-  --ink: #14181f;
-  --mute: #5d6675;
-  --line: #d5dae1;
-  --t-experience: #2f5bea;
-  --t-education: #0f8a6b;
-  --t-projects: #e4572e;
-  --t-research: #b07d00;
-  --t-awards: #c2305d;
-  --t-events: #0a7f96;
+  --soft: #f4f4f5;
+  --ink: #09090b;
+  --mute: #71717a;
+  --line: #e4e4e7;
+  --accent: #c8102e;
+  --t-experience: #2563eb;
+  --t-education: #047857;
+  --t-projects: #c2410c;
+  --t-research: #a16207;
+  --t-awards: #be185d;
+  --t-events: #0e7490;
 }
 
 html {
   background: var(--ground);
   color: var(--ink);
   color-scheme: light;
+  scroll-behavior: smooth;
 }
+
+/* Menu links glide to a section and stop a little above its heading. */
+[id] { scroll-margin-top: 2rem; }
 
 body {
   font-family: var(--font-body), system-ui, sans-serif;
   font-size: 16px;
-  line-height: 1.55;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  padding-bottom: 7rem; /* room for the floating menu */
 }
 
 h1, h2, h3 {
-  font-family: var(--font-display), system-ui, sans-serif;
+  font-family: var(--font-body), system-ui, sans-serif;
   text-wrap: balance;
 }
 
 :focus-visible {
-  outline: 2px solid var(--t-experience);
+  outline: 2px solid var(--ink);
   outline-offset: 3px;
-  border-radius: 4px;
+  border-radius: 6px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  ::view-transition-group(*) {
-    animation-duration: 240ms;
-    animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
-  }
+/* Underline that draws in on hover. */
+.link {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 200ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
+.link:focus-visible { background-size: 100% 1px; }
+@media (hover: hover) { .link:hover { background-size: 100% 1px; } }
+
+/* Cards lift 2px on hover; buttons press 1px. */
+.lift { transition: transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 180ms ease, border-color 180ms ease; }
+/* Hover only where there is a mouse: on a phone a tap would leave the hover look stuck on. */
+@media (hover: hover) { .lift:hover { transform: translateY(-2px); box-shadow: 0 8px 24px -14px rgb(9 9 11 / 0.25); border-color: #d4d4d8; } }
+.press { transition: transform 120ms ease, background-color 150ms ease, color 150ms ease, border-color 150ms ease; }
+.press:active { transform: translateY(1px) scale(0.98); }
+/* Taps get the press above instead of the grey flash; no double-tap zoom delay on controls. */
+a, button { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+/* A row you can swipe sideways, without a visible scrollbar. */
+.no-scrollbar { scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* The hero rises once on load (reduced motion: shown at once). */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(12px); filter: blur(4px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-enter] > * { animation: rise 500ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  [data-enter] > *:nth-child(2) { animation-delay: 80ms; }
+  [data-enter] > *:nth-child(3) { animation-delay: 160ms; }
+  [data-enter] > *:nth-child(4) { animation-delay: 240ms; }
+}
+
+/* The opening scene (components/Intro.tsx). Shown only while html[data-intro] is set by the head script. */
+.intro { display: none; }
+html[data-intro] .intro { display: block; }
+html[data-intro] { overflow: hidden; }
+/* While it plays, the hero waits (its entrance starts when the scene ends) and its circle is where he lands. */
+html[data-intro] [data-enter] > * { animation-play-state: paused; }
+html[data-intro] #hero-avatar { visibility: hidden; }
+html.intro-landed #hero-avatar { animation: none !important; }
+.dock { transition: opacity 400ms ease 150ms; }
+html[data-intro] .dock { opacity: 0; transition: none; }
+
+/* Details rows: the chevron turns when open. */
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+details[open] > summary .chev { transform: rotate(90deg); }
+
+/* Pixel Hassan in the avatar: blinks now and then, waves on hover or tap. --px is one frame's width. */
+.sprite {
+  background-image: url(/sprite/hassan.png);
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+}
+@keyframes idle-blink { 0%, 92% { background-position-x: 0; } 93%, 100% { background-position-x: calc(var(--px) * -1); } }
+@keyframes wave { 0% { background-position-x: calc(var(--px) * -9); } 50% { background-position-x: calc(var(--px) * -10); } }
+@media (prefers-reduced-motion: no-preference) {
+  .sprite-idle { animation: idle-blink 3.2s steps(1) infinite; }
+  .sprite-idle:hover, .sprite-idle[data-wave='1'] { animation: wave 0.5s steps(1) infinite; }
+}
+
+/* Pixel Hassan's speech bubble */
+.pixel-bubble { opacity: 0; transform: translateY(4px); transition: opacity 160ms ease, transform 160ms ease; }
+.pixel-bubble[data-show='1'] { opacity: 1; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-}
-
-@keyframes toast-in {
-  from { opacity: 0; transform: translateY(10px) scale(0.98); }
-  to { opacity: 1; transform: none; }
-}
-@keyframes fade-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-@keyframes star-glow {
-  0%, 100% { opacity: 0.55; }
-  50% { opacity: 1; }
-}
-@media (prefers-reduced-motion: no-preference) {
-  .toast-in { animation: toast-in 240ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
-  .fade-in { animation: fade-in 420ms ease-out both; }
-  .star-glow { animation: star-glow 2.4s ease-in-out infinite; }
+  .lift:hover { transform: none; }
 }

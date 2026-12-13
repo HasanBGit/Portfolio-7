@@ -144,33 +144,12 @@
   ],
   "pivots": [
     {
-      "after": "ashour-hotel",
-      "when": "Aug 2023",
-      "label": "Changed field: hospitality to software engineering"
-    },
-    {
-      "after": "uqu-degree",
+      "date": "2024-09-15",
       "when": "Sep 2024",
       "label": "Changed focus: software engineering to AI"
     }
   ],
   "stops": [
-    {
-      "id": "ashour-hotel",
-      "track": "experience",
-      "title": "Receptionist and English translator",
-      "org": "Ashour Hotel",
-      "date": "2023-06-01",
-      "exact": false,
-      "when": "Jun 2023, Hajj 1444 AH",
-      "summary": "Checked in Hajj pilgrims and translated for English-speaking guests. I returned for a second season in 2024.",
-      "logo": null,
-      "link": null,
-      "big": {
-        "value": "1444 AH",
-        "label": "first Hajj season, again in 1445 AH"
-      }
-    },
     {
       "id": "uqu-degree",
       "track": "education",
@@ -179,7 +158,7 @@
       "date": "2023-08-01",
       "exact": false,
       "when": "Aug 2023",
-      "summary": "Switched from hospitality to software engineering. First Honors three years in a row.",
+      "summary": "I started the B.S. in Software Engineering at Umm Al-Qura University, and I have held First Honors in every one of my first three years there.",
       "logo": "/logos/uqu.png",
       "link": null,
       "big": {
@@ -195,7 +174,7 @@
       "date": "2024-10-01",
       "exact": false,
       "when": "Oct 2024",
-      "summary": "Entered a three-stage AI program and finished the Advanced stage: image classification, segmentation and detection in PyTorch.",
+      "summary": "I entered KAUST Academy's three-stage AI program and finished the Advanced stage: image classification, segmentation and detection in PyTorch.",
       "logo": "/logos/kaust.png",
       "link": null,
       "big": {
@@ -207,13 +186,13 @@
       "id": "synapse-site",
       "track": "projects",
       "title": "Synapse website, first commit",
-      "org": "synapseksa.tech",
+      "org": "Synapse",
       "date": "2024-12-15",
       "exact": true,
       "when": "15 Dec 2024",
-      "summary": "Started the website of the Synapse community. It is still being updated.",
+      "summary": "I made the first commit on the Synapse community website, and it is still being updated today, with every single change tracked in its commits.",
       "logo": "/logos/synapse.png",
-      "link": "https://synapseksa.tech/",
+      "link": null,
       "big": {
         "value": "141",
         "label": "commits so far"
@@ -227,7 +206,7 @@
       "date": "2025-02-21",
       "exact": true,
       "when": "15 to 21 Feb 2025",
-      "summary": "Completed the Advanced AI program that KAUST runs with NTDP: 40 hours of training in one week.",
+      "summary": "I completed the Advanced AI stage that KAUST Academy runs with NTDP, which packed 40 hours of training into a single, very full week of study.",
       "logo": "/logos/kaust.png",
       "link": null,
       "big": {
@@ -238,33 +217,18 @@
     {
       "id": "kaust-rejection",
       "track": "education",
-      "title": "Rejected by KAUST, studied its materials",
+      "title": "Rejected by KAUST Academy",
       "org": "KAUST Academy, Summer 2025",
       "date": "2025-03-15",
       "exact": false,
       "when": "Mar 2025",
-      "summary": "In March 2025 KAUST rejected my application. I started working through its course materials from GitHub that same month.",
+      "summary": "KAUST Academy turned down my Summer 2025 application, so when its course materials came out on GitHub in June 2026 I worked through them myself.",
       "logo": "/logos/kaust.png",
       "link": null,
       "big": {
-        "value": "Mar 2025",
-        "label": "Rejected, so I studied their course myself"
-      }
-    },
-    {
-      "id": "al-yamama-2025",
-      "track": "experience",
-      "title": "Platform agent, first Hajj season",
-      "org": "AL-YAMAMA Company",
-      "date": "2025-06-05",
-      "exact": false,
-      "when": "Jun 2025, Hajj 1446 AH",
-      "summary": "Worked on the platform for a month, helping pilgrims move safely and in order.",
-      "logo": "/logos/alyamama.png",
-      "link": null,
-      "big": {
-        "value": "1446 AH",
-        "label": "Hajj season, platform agent"
+        "value": "Jun 2026",
+        "label": "started their course from GitHub",
+        "placeholder": true
       }
     },
     {
@@ -275,7 +239,7 @@
       "date": "2025-06-19",
       "exact": false,
       "when": "Jun 2025",
-      "summary": "Built robots with Arduino, ESP32 and ROS2, an OpenCV vision pipeline and a voice assistant (speech to text, LLM, text to speech).",
+      "summary": "At Smart Methods I built robots with Arduino, ESP32 and ROS2, an OpenCV vision pipeline, and a voice assistant from speech to text and back.",
       "logo": "/logos/smartmethods.png",
       "link": null,
       "big": {
@@ -291,12 +255,13 @@
       "date": "2025-06-26",
       "exact": true,
       "when": "26 Jun 2025, first commit",
-      "summary": "The first version of my portfolio went live on my own domain. This path is its newest rebuild.",
+      "summary": "The first version of this portfolio went live on my own domain, hsnb.site, and the path you are reading right now is its newest full rebuild.",
       "logo": null,
       "link": "https://hsnb.site/",
       "big": {
         "value": "Jun 2025",
-        "label": "This portfolio goes online"
+        "label": "This portfolio goes online",
+        "placeholder": true
       }
     },
     {
@@ -307,7 +272,7 @@
       "date": "2025-07-01",
       "exact": false,
       "when": "Jul 2025",
-      "summary": "Cleaned and analysed real business data with Python, SQL and Excel, and built Tableau and Power BI dashboards.",
+      "summary": "As a remote data analyst for Uptrail in London, I cleaned and analysed real business data with Python, SQL and Excel, then built its dashboards.",
       "logo": "/logos/uptrail.png",
       "link": null,
       "big": {
@@ -323,7 +288,7 @@
       "date": "2025-08-14",
       "exact": false,
       "when": "Aug 2025",
-      "summary": "Completed eight weeks of training across the mechanical, electronics, software and AI teams.",
+      "summary": "I completed the eight-week Smart Methods internship after rotating through four teams, building robots, a vision pipeline and a voice assistant.",
       "logo": "/logos/smartmethods.png",
       "link": null,
       "big": {
@@ -339,12 +304,13 @@
       "date": "2025-08-16",
       "exact": false,
       "when": "Aug 2025",
-      "summary": "The company gave me an award when the internship ended.",
+      "summary": "Smart Methods gave me an award at the end of my internship, after eight weeks spent across its mechanical, electronics, software and AI teams.",
       "logo": "/logos/smartmethods.png",
       "link": null,
       "big": {
         "value": "Aug 2025",
-        "label": "Award from Smart Methods"
+        "label": "Award from Smart Methods",
+        "placeholder": true
       }
     },
     {
@@ -355,8 +321,8 @@
       "date": "2025-08-19",
       "exact": true,
       "when": "19 Aug 2025",
-      "summary": "GPT-4.1 answered my Saudi dialect in Egyptian. I fine-tuned ALLaM-7B with LoRA on 5,466 pairs, and slips into formal Arabic fell from 33% to 6%.",
-      "logo": null,
+      "summary": "GPT-4.1 answered my Saudi dialect in Egyptian, so I fine-tuned ALLaM-7B with LoRA on 5,466 pairs, and formal Arabic slips fell from 33% to 6%.",
+      "logo": "/logos/arxiv.png",
       "link": "https://www.arxiv.org/abs/2508.13525",
       "big": {
         "value": "84%",
@@ -371,7 +337,7 @@
       "date": "2025-08-25",
       "exact": false,
       "when": "Aug 2025",
-      "summary": "Six of us formed the graduation team and chose LucidFlow, the platform of Lucidya's Quality of Work initiative.",
+      "summary": "Six of us formed our graduation team and chose LucidFlow, the platform behind Lucidya's Quality of Work initiative, as the project to build.",
       "logo": "/logos/uqu.png",
       "link": null,
       "big": {
@@ -387,7 +353,7 @@
       "date": "2025-08-31",
       "exact": false,
       "when": "Aug 2025",
-      "summary": "Presented the findings to technical and non-technical stakeholders and earned an official recommendation letter.",
+      "summary": "I finished at Uptrail by presenting my findings to technical and non-technical stakeholders, and I earned an official recommendation letter.",
       "logo": "/logos/uptrail.png",
       "link": "https://drive.google.com/file/d/1MT1BZYHqZcvKfMhM3AVBGndY0aQO_t9o/view",
       "big": {
@@ -403,8 +369,8 @@
       "date": "2025-09-15",
       "exact": false,
       "when": "Sep to Oct 2025",
-      "summary": "We talked to over 130 engineers and executives, and many companies answered. Lucidya was one we were glad to go with.",
-      "logo": null,
+      "summary": "To find a company to host our graduation project we talked to 130+ engineers and executives, and Lucidya was the one we were glad to go with.",
+      "logo": "/logos/uqu.png",
       "link": null,
       "big": {
         "value": "130+",
@@ -419,12 +385,13 @@
       "date": "2025-10-01",
       "exact": false,
       "when": "Oct 2025",
-      "summary": "Led the committee that plans research workshops, events and project-based learning for students.",
+      "summary": "As Vice President of the R&D Club's scientific committee, I planned research workshops, events and project-based learning for fellow students.",
       "logo": "/logos/rdc.png",
       "link": null,
       "big": {
         "value": "Oct 2025",
-        "label": "Vice President, Scientific Committee"
+        "label": "Vice President, Scientific Committee",
+        "placeholder": true
       }
     },
     {
@@ -435,12 +402,13 @@
       "date": "2025-10-14",
       "exact": false,
       "when": "Oct 2025",
-      "summary": "Built AI applications in Python and FastAPI, including RAG with embeddings, vector databases and semantic search.",
+      "summary": "I joined Synapse as an AI engineer and built apps in Python and FastAPI, including RAG with embeddings, vector databases and semantic search.",
       "logo": "/logos/synapse.png",
       "link": null,
       "big": {
         "value": "Oct 2025",
-        "label": "Joined Synapse as AI engineer"
+        "label": "Joined Synapse as AI engineer",
+        "placeholder": true
       }
     },
     {
@@ -451,12 +419,13 @@
       "date": "2025-10-25",
       "exact": true,
       "when": "25 Oct 2025",
-      "summary": "I began with a literature review on how LLMs are evaluated. We had no results yet.",
+      "summary": "I started on Haakkim with a literature review of how LLMs are evaluated, back when we had no results yet and the platform did not exist at all.",
       "logo": "/logos/haakkim.png",
       "link": null,
       "big": {
         "value": "Oct 2025",
-        "label": "Research assistant, literature review first"
+        "label": "Research assistant, literature review first",
+        "placeholder": true
       }
     },
     {
@@ -467,12 +436,12 @@
       "date": "2025-11-17",
       "exact": true,
       "when": "17 Nov 2025, earliest file",
-      "summary": "Built LuQua, the AI assistant, and the Doc Agent inside LucidFlow, and worked across the platform. LuQua helps 130+ engineers.",
+      "summary": "At Lucidya I built LuQua, the AI assistant, and the Doc Agent inside LucidFlow, and worked across the platform, which 130+ engineers now use.",
       "logo": "/logos/lucidya.png",
       "link": "https://www.lucidya.com/blog/how-our-engineers-built-7-ai-tools-that-save-thousands-of-hours",
       "big": {
         "value": "130+",
-        "label": "engineers use LuQua"
+        "label": "engineers use LucidFlow"
       }
     },
     {
@@ -483,7 +452,7 @@
       "date": "2025-11-26",
       "exact": true,
       "when": "26 Nov 2025, first commit",
-      "summary": "The public arena where anyone can vote between two Arabic LLM answers, open at haakkim.tech.",
+      "summary": "Haakkim went online at haakkim.tech as a public arena where anyone can vote between two Arabic LLM answers, across 11 varieties of the language.",
       "logo": "/logos/haakkim.png",
       "link": "https://haakkim.tech/",
       "big": {
@@ -499,7 +468,7 @@
       "date": "2026-01-30",
       "exact": true,
       "when": "30 Jan 2026",
-      "summary": "Joined an Arabic AI research community as a researcher. The shared-task papers below came from here.",
+      "summary": "I joined the Arabic AI research community NAMAA as a researcher, and the LREC and ArabicNLP shared-task papers further up the path began here.",
       "logo": "/logos/namaa.png",
       "link": null,
       "big": {
@@ -515,7 +484,7 @@
       "date": "2026-01-31",
       "exact": false,
       "when": "Jan 2026",
-      "summary": "Ended the committee role after four months and moved up to Vice President of the club in April.",
+      "summary": "I ended the scientific committee role after four months, and in April the club then moved me up to become Vice President of the whole R&D Club.",
       "logo": "/logos/rdc.png",
       "link": null,
       "big": {
@@ -531,12 +500,13 @@
       "date": "2026-02-08",
       "exact": true,
       "when": "8 to 12 Feb 2026",
-      "summary": "Presented my first paper at the First Research Conference for Students of Makkah Region Universities.",
+      "summary": "I presented my first paper, Saudi-Dialect-ALLaM, at the First Research Conference for Students of Makkah Region Universities, held in Jeddah.",
       "logo": null,
       "link": "https://rcusm.uj.edu.sa/",
       "big": {
         "value": "Feb 2026",
-        "label": "First paper presented"
+        "label": "First paper presented",
+        "placeholder": true
       }
     },
     {
@@ -547,7 +517,7 @@
       "date": "2026-03-01",
       "exact": false,
       "when": "Mar 2026 to present",
-      "summary": "I lead the technical team of the Synapse community, which builds its website and its platform.",
+      "summary": "As Deputy Director for Technical and Development, I lead the Synapse technical team that builds both the community's website and its platform.",
       "logo": "/logos/synapse.png",
       "link": null,
       "big": {
@@ -563,7 +533,7 @@
       "date": "2026-03-31",
       "exact": false,
       "when": "Mar 2026",
-      "summary": "Left the AI engineer role after six months and moved to lead the technical team.",
+      "summary": "After six months as an AI engineer at Synapse I left the role, because I moved up to lead the community's technical team as its Deputy Director.",
       "logo": "/logos/synapse.png",
       "link": null,
       "big": {
@@ -579,7 +549,7 @@
       "date": "2026-04-01",
       "exact": false,
       "when": "Apr 2026 to present",
-      "summary": "Vice President of the club since April. I built its Arabic website and admin dashboard with FastAPI and React.",
+      "summary": "I moved up from the scientific committee to Vice President of the R&D Club in April, and I also built the club's Arabic website and dashboard.",
       "logo": "/logos/rdc.png",
       "link": "https://rdcuqu.club/",
       "big": {
@@ -595,7 +565,7 @@
       "date": "2026-05-01",
       "exact": false,
       "when": "May 2026",
-      "summary": "Won first place and a 3,000 SAR prize with Sawb, which flags where an Arabic LLM answer breaks cultural norms.",
+      "summary": "Sawb, which flags where an Arabic LLM answer breaks cultural norms, won first place in the AI Glossary Challenge and with it a 3,000 SAR prize.",
       "logo": "/logos/icaire.png",
       "link": "https://github.com/HasanBGit/Sawb",
       "big": {
@@ -611,7 +581,7 @@
       "date": "2026-05-09",
       "exact": true,
       "when": "9 May 2026, first commit",
-      "summary": "A detect-then-explain system that flags cultural and ethical violations in Arabic LLM answers, with the explanation in Arabic.",
+      "summary": "Sawb flags cultural and ethical violations in Arabic LLM answers and explains each in Arabic. We built it for Track 3 of the ICAIRE hackathon.",
       "logo": "/logos/icaire.png",
       "link": "https://github.com/HasanBGit/Sawb",
       "big": {
@@ -627,7 +597,7 @@
       "date": "2026-05-11",
       "exact": true,
       "when": "11 to 16 May 2026",
-      "summary": "Both shared-task papers, accepted in March, appeared at LREC. The King Salman Global Academy for Arabic thanked me for my part in the joint task.",
+      "summary": "Our two shared-task papers appeared at LREC in Palma, and the King Salman Global Academy for Arabic thanked me for my part in the joint task.",
       "logo": "/logos/namaa.png",
       "link": null,
       "big": {
@@ -643,7 +613,7 @@
       "date": "2026-05-11",
       "exact": true,
       "when": "11 May 2026",
-      "summary": "Adapted a handwriting model for Arabic manuscripts with LoRA, cutting GPU memory from 40 GB to 8 GB. First per line, third overall.",
+      "summary": "We adapted a handwriting model to Arabic manuscripts with LoRA, cutting GPU memory from 40 to 8 GB, and came first per line and third overall.",
       "logo": "/logos/namaa.png",
       "link": "https://aclanthology.org/2026.nakbanlp-1.21/",
       "big": {
@@ -659,7 +629,7 @@
       "date": "2026-05-11",
       "exact": true,
       "when": "11 May 2026",
-      "summary": "Added vowel marks to Arabic speech transcripts. Of 18 models compared, text-only beat multimodal. Fifth of seven teams.",
+      "summary": "We added vowel marks to Arabic speech transcripts, compared 18 models and found that text-only beat multimodal, finishing fifth of seven teams.",
       "logo": "/logos/namaa.png",
       "link": "https://aclanthology.org/2026.osact-1.31/",
       "big": {
@@ -675,28 +645,12 @@
       "date": "2026-05-17",
       "exact": true,
       "when": "17 May 2026, first commit",
-      "summary": "Built the club's Arabic website and admin dashboard with FastAPI and React: 40 members, 185 form responses and the Athar program site.",
+      "summary": "I built the club's Arabic website and admin dashboard with FastAPI and React, now holding 40 members, 185 form responses and the Athar site.",
       "logo": "/logos/rdc.png",
       "link": "https://rdcuqu.club/",
       "big": {
         "value": "3,815",
         "label": "site visits, 1,426 from Athar"
-      }
-    },
-    {
-      "id": "al-yamama",
-      "track": "experience",
-      "title": "Platform agent, second Hajj season",
-      "org": "AL-YAMAMA Company",
-      "date": "2026-05-25",
-      "exact": false,
-      "when": "May 2026, Hajj 1447 AH",
-      "summary": "Back on the platform for a second Hajj season, helping pilgrims move safely and in order.",
-      "logo": "/logos/alyamama.png",
-      "link": null,
-      "big": {
-        "value": "1447 AH",
-        "label": "Hajj season, platform agent"
       }
     },
     {
@@ -707,7 +661,7 @@
       "date": "2026-05-31",
       "exact": false,
       "when": "May 2026",
-      "summary": "Handed over a live platform: collected the human votes, built the ranking and co-wrote the paper.",
+      "summary": "I handed over Haakkim as a live platform after collecting human votes, building the ranking and co-writing what became the IEEE Access paper.",
       "logo": "/logos/haakkim.png",
       "link": null,
       "big": {
@@ -723,7 +677,7 @@
       "date": "2026-05-31",
       "exact": false,
       "when": "May 2026",
-      "summary": "Finished our graduation project: the LucidFlow platform with KPI dashboards, risky pull request flags, onboarding, LuQua and the Doc Agent. Seven tools in all.",
+      "summary": "We delivered our graduation project, LucidFlow: KPI dashboards, risky pull request flags, onboarding, LuQua and the Doc Agent, seven in all.",
       "logo": "/logos/lucidya.png",
       "link": "https://www.lucidya.com/blog/how-our-engineers-built-7-ai-tools-that-save-thousands-of-hours",
       "big": {
@@ -739,7 +693,7 @@
       "date": "2026-06-10",
       "exact": false,
       "when": "Jun 2026",
-      "summary": "Won first place in the Smart Tourism and Advanced Technologies track.",
+      "summary": "We won first place in the Smart Tourism and Advanced Technologies track of the Tourism Innovation Hackathon, one month after our ICAIRE win.",
       "logo": null,
       "link": null,
       "big": {
@@ -755,7 +709,7 @@
       "date": "2026-06-11",
       "exact": true,
       "when": "11 Jun 2026, folder created",
-      "summary": "Built the AI side of Masar, which turns each attendee's conference journey into a personal story. Became an ambassador in August.",
+      "summary": "I built the AI side of Masar, which turns each attendee's conference journey into a personal story, and in August became the event's ambassador.",
       "logo": "/logos/gsr.png",
       "link": null,
       "big": {
@@ -771,7 +725,7 @@
       "date": "2026-06-20",
       "exact": true,
       "when": "20 Jun 2026, earliest file",
-      "summary": "Ran AI infrastructure on Kubernetes: GPU scheduling, capacity planning and self-healing. It made me ask how models run faster and cheaper.",
+      "summary": "In Masar I ran AI infrastructure on Kubernetes, from GPU scheduling to self-healing, which made me ask how models can run faster and cheaper.",
       "logo": "/logos/sani.png",
       "link": null,
       "big": {
@@ -787,7 +741,7 @@
       "date": "2026-06-28",
       "exact": true,
       "when": "28 Jun 2026",
-      "summary": "Led two projects in eight weeks: Asalah, a public ranking of image models on Saudi culture, and WarfaRisk, a warfarin dosing pipeline.",
+      "summary": "At the Alfaisal AI Center I led two projects in eight weeks: Asalah, ranking image models on Saudi culture, and WarfaRisk for warfarin dosing.",
       "logo": "/logos/alfaisal.png",
       "link": null,
       "big": {
@@ -803,7 +757,7 @@
       "date": "2026-06-30",
       "exact": true,
       "when": "30 Jun 2026, earliest file",
-      "summary": "Built Maw, a recruiter agent, and a search over 400,000 CVs with no embeddings: nDCG@10 of 0.81 in 1.4 seconds.",
+      "summary": "At MawHub I built Maw, a recruiter agent, and a search over 400,000 CVs that uses no embeddings yet reaches an nDCG@10 of 0.81 in 1.4 seconds.",
       "logo": "/logos/mawhub.png",
       "link": null,
       "big": {
@@ -819,7 +773,7 @@
       "date": "2026-06-30",
       "exact": false,
       "when": "Jun 2026",
-      "summary": "Ended the internship after eight months. LuQua stays in production.",
+      "summary": "I ended the Lucidya internship after eight months on the Quality of Work initiative, and LuQua, the assistant I built there, is still running.",
       "logo": "/logos/lucidya.png",
       "link": null,
       "big": {
@@ -835,7 +789,7 @@
       "date": "2026-07-04",
       "exact": true,
       "when": "4 Jul 2026, earliest project file",
-      "summary": "People pick the real photo or the better generated image. Their votes rank image models on how well they show Saudi culture.",
+      "summary": "On Asalah, people pick the real photo or the better generated image, and their votes rank the image models on how well they show Saudi culture.",
       "logo": "/logos/alfaisal.png",
       "link": "https://asalah.ai",
       "big": {
@@ -851,7 +805,7 @@
       "date": "2026-07-06",
       "exact": true,
       "when": "6 Jul 2026, transcript date",
-      "summary": "Held First Honors for three consecutive years, with a 3.86 GPA over 141 credit hours.",
+      "summary": "My transcript shows First Honors for three consecutive years at Umm Al-Qura University, with a 3.86 GPA held across 141 credit hours of study.",
       "logo": "/logos/uqu.png",
       "link": null,
       "big": {
@@ -867,7 +821,7 @@
       "date": "2026-07-08",
       "exact": true,
       "when": "8 Jul 2026",
-      "summary": "People vote blind between two Arabic LLM answers. A Bradley-Terry model turns the votes into a ranking with confidence intervals.",
+      "summary": "On Haakkim people vote blind between two Arabic LLM answers, and a Bradley-Terry model turns the votes into a ranking with confidence intervals.",
       "logo": "/logos/haakkim.png",
       "link": "https://haakkim.tech/",
       "big": {
@@ -883,7 +837,7 @@
       "date": "2026-07-08",
       "exact": true,
       "when": "8 Jul 2026, folder created",
-      "summary": "Volunteer in SMAIL, a program under SDAIA that links Saudi students with mentors worldwide for AI in healthcare.",
+      "summary": "I volunteered as Member of Technical Staff at SMAIL, an SDAIA program that links Saudi students with mentors worldwide for AI in healthcare.",
       "logo": "/logos/smail.png",
       "link": "https://smail.org.sa/",
       "big": {
@@ -899,7 +853,7 @@
       "date": "2026-07-12",
       "exact": true,
       "when": "12 Jul 2026",
-      "summary": "Designed Sarab, a benchmark that finds why vision-language models hallucinate on Arab content. Six models followed a wrong caption on 31 to 75% of items.",
+      "summary": "We designed Sarab to find why vision-language models hallucinate on Arab content, and six models followed a wrong caption on 31 to 75% of items.",
       "logo": "/logos/kku.png",
       "link": null,
       "big": {
@@ -915,8 +869,8 @@
       "date": "2026-07-15",
       "exact": true,
       "when": "15 Jul 2026",
-      "summary": "Presented NovaLearn: The Learning OS in the final pitch at the Education University of Hong Kong, and won a Merit.",
-      "logo": "/logos/hong-kong-flag.svg",
+      "summary": "In the final pitch at the Education University of Hong Kong, we presented NovaLearn, The Learning OS, and won a Merit at the AIREA competition.",
+      "logo": "/logos/airea.png",
       "link": null,
       "big": {
         "value": "Merit",
@@ -931,7 +885,7 @@
       "date": "2026-07-23",
       "exact": true,
       "when": "23 Jul 2026",
-      "summary": "The blog tells how six of us built seven AI tools in six months. Docs that took a day now take 5 to 10 minutes.",
+      "summary": "Lucidya's blog told how six of us built seven AI tools in six months, including a docs pipeline that cut a day of writing to 5 to 10 minutes.",
       "logo": "/logos/lucidya.png",
       "link": "https://www.lucidya.com/blog/how-our-engineers-built-7-ai-tools-that-save-thousands-of-hours",
       "big": {
@@ -947,7 +901,7 @@
       "date": "2026-08-01",
       "exact": false,
       "when": "Aug 2026 to present",
-      "summary": "Promoted to lead the research team behind seven shared-task papers in 2026, and set its Arabic NLP agenda.",
+      "summary": "NAMAA promoted me to its board to lead the research team, which wrote seven shared-task papers in 2026, and to set its own Arabic NLP agenda.",
       "logo": "/logos/namaa.png",
       "link": null,
       "big": {
@@ -963,12 +917,12 @@
       "date": "2026-08-06",
       "exact": true,
       "when": "6 Aug 2026, latest file",
-      "summary": "Completed the AI infrastructure track and its final project.",
+      "summary": "I completed SANI's seven-week Masar program in August, finishing the AI infrastructure track on Kubernetes together with its own final project.",
       "logo": "/logos/sani.png",
       "link": null,
       "big": {
         "value": "7",
-        "label": "weeks, 20 Jun to 6 Aug"
+        "label": "weeks, Jun to Aug"
       }
     },
     {
@@ -979,12 +933,13 @@
       "date": "2026-08-19",
       "exact": true,
       "when": "19 Aug 2026",
-      "summary": "Taught in the workshop and piloted an Arabic AI-literacy curriculum.",
+      "summary": "At the MIT RAISE Day of AI workshop at Alfaisal, I taught Arabic localization and helped pilot a curriculum that teaches AI literacy in Arabic.",
       "logo": "/logos/alfaisal.png",
       "link": null,
       "big": {
         "value": "Aug 2026",
-        "label": "Arabic AI-literacy curriculum piloted"
+        "label": "Arabic AI-literacy curriculum piloted",
+        "placeholder": true
       }
     },
     {
@@ -995,7 +950,7 @@
       "date": "2026-08-20",
       "exact": true,
       "when": "20 Aug 2026",
-      "summary": "Finished the eight-week training. Both papers were published in October.",
+      "summary": "The eight-week Alfaisal fellowship ended with both projects done, and the two WarfaRisk papers that came out of it were published in October.",
       "logo": "/logos/alfaisal.png",
       "link": null,
       "big": {
@@ -1011,7 +966,7 @@
       "date": "2026-08-20",
       "exact": true,
       "when": "20 Aug 2026",
-      "summary": "Finished the fellowship after running the full Sarab evaluation.",
+      "summary": "I finished the King Khalid University fellowship after we ran the full Sarab evaluation across six vision-language models and their replies.",
       "logo": "/logos/kku.png",
       "link": null,
       "big": {
@@ -1027,7 +982,7 @@
       "date": "2026-08-23",
       "exact": true,
       "when": "23 Aug 2026",
-      "summary": "Working on a VR study to reduce motion sickness: eye tracking and sensors linked to Unity, with a gaze-based effect that narrows the view.",
+      "summary": "At KACST I work on a VR study to reduce motion sickness, linking eye tracking and sensors to Unity with a gaze-based effect narrowing the view.",
       "logo": "/logos/kacst.png",
       "link": null,
       "big": {
@@ -1043,7 +998,7 @@
       "date": "2026-08-31",
       "exact": true,
       "when": "31 Aug 2026",
-      "summary": "Showed SMAIL's volunteer program, which links Saudi students with mentors worldwide, at the exhibition booth.",
+      "summary": "At LEAP 2026 in Riyadh I stood at the SMAIL booth and showed its volunteer program, which links Saudi students with AI mentors around the world.",
       "logo": "/logos/smail.png",
       "link": "https://smail.org.sa/",
       "big": {
@@ -1059,7 +1014,7 @@
       "date": "2026-09-01",
       "exact": false,
       "when": "Sep 2026 to present",
-      "summary": "Member of Cohere as a volunteer.",
+      "summary": "I joined the Cohere community as a volunteer member in September, adding a global AI community to the Arabic NLP research I already do at NAMAA.",
       "logo": "/logos/cohere.png",
       "link": null,
       "big": {
@@ -1075,7 +1030,7 @@
       "date": "2026-09-14",
       "exact": true,
       "when": "14 to 17 Sep 2026",
-      "summary": "Presented Sawb: Cultural Hallucination Detection in Arabic LLMs at the ICAIRE booth.",
+      "summary": "At the 4th UNESCO Global Forum on AI Ethics in Riyadh, I showed Sawb, which detects cultural hallucinations in Arabic LLMs, at the ICAIRE booth.",
       "logo": "/logos/icaire.png",
       "link": "https://github.com/HasanBGit/Sawb",
       "big": {
@@ -1091,7 +1046,7 @@
       "date": "2026-10-01",
       "exact": false,
       "when": "Oct 2026 to present",
-      "summary": "I approve every pull request, keep each intern on task, and own releases and the changelog.",
+      "summary": "After four months as an AI engineer I became acting Tech Lead, so I now approve every pull request, keep eight interns on task and own releases.",
       "logo": "/logos/mawhub.png",
       "link": null,
       "big": {
@@ -1107,12 +1062,13 @@
       "date": "2026-10-02",
       "exact": false,
       "when": "Oct 2026 to present",
-      "summary": "Researching how safely AI agents use tools and web search, and how to evaluate them in Arabic and across several turns.",
+      "summary": "At ICAIRE I research how safely AI agents use tools and web search, and how to evaluate that in Arabic and across several turns of conversation.",
       "logo": "/logos/icaire.png",
       "link": null,
       "big": {
         "value": "Oct 2026",
-        "label": "Joined ICAIRE as a researcher"
+        "label": "Joined ICAIRE as a researcher",
+        "placeholder": true
       }
     },
     {
@@ -1123,8 +1079,8 @@
       "date": "2026-10-15",
       "exact": true,
       "when": "15 Oct 2026",
-      "summary": "Warfarin dosing on 6,037 patients. A deep ensemble covered 24.9% of true doses; conformal prediction reached 89.8%, yet still missed Black patients.",
-      "logo": null,
+      "summary": "Dosing warfarin for 6,037 patients, a deep ensemble covered 24.9% of true doses; conformal prediction hit 89.8% but still missed Black patients.",
+      "logo": "/logos/jpm.png",
       "link": "https://doi.org/10.3390/jpm16100531",
       "big": {
         "value": "89.8%",
@@ -1139,8 +1095,8 @@
       "date": "2026-10-19",
       "exact": true,
       "when": "19 Oct 2026",
-      "summary": "A nine-phase open pipeline for warfarin dosing with SHAP explanations and a FHIR R4 interface. Covered by Al Arabiya.",
-      "logo": null,
+      "summary": "This WarfaRisk paper is a nine-phase open pipeline for warfarin dosing, with SHAP explanations and a FHIR R4 interface. Al Arabiya covered it.",
+      "logo": "/logos/ai-mdpi.png",
       "link": "https://doi.org/10.3390/ai7100431",
       "big": {
         "value": "9",
@@ -1155,12 +1111,13 @@
       "date": "2026-10-21",
       "exact": true,
       "when": "21 Oct 2026",
-      "summary": "Al Arabiya reported on WarfaRisk, the Saudi system that predicts warfarin doses and shows how far to trust each one.",
+      "summary": "Al Arabiya reported on WarfaRisk, the Saudi system that predicts a warfarin dose for each patient and shows how far to trust each prediction.",
       "logo": null,
       "link": "https://ara.tv/jabo9",
       "big": {
         "value": "Oct 2026",
-        "label": "Al Arabiya covers WarfaRisk"
+        "label": "Al Arabiya covers WarfaRisk",
+        "placeholder": true
       }
     },
     {
@@ -1171,7 +1128,7 @@
       "date": "2026-10-24",
       "exact": true,
       "when": "24 Oct 2026",
-      "summary": "Fine-tuned models scored 0.93 on development and 0.22 on test. Zero-shot LLMs matched them with no training. Third of 18.",
+      "summary": "Fine-tuned models scored 0.93 on development but 0.22 on test, while zero-shot LLMs matched them with no training. We placed third of 18 teams.",
       "logo": "/logos/namaa.png",
       "link": "https://aclanthology.org/2026.arabicnlp-sharedtasks.33/",
       "big": {
@@ -1187,7 +1144,7 @@
       "date": "2026-10-24",
       "exact": true,
       "when": "24 Oct 2026",
-      "summary": "Reverses a dialect sentence's sentiment while keeping its meaning. The most complex ensemble lost to a simpler one on test.",
+      "summary": "The task was to reverse a dialect sentence's sentiment while keeping its meaning, and on test our most complex ensemble lost to a simpler one.",
       "logo": "/logos/namaa.png",
       "link": "https://aclanthology.org/2026.arabicnlp-sharedtasks.182/",
       "big": {
@@ -1203,7 +1160,7 @@
       "date": "2026-10-24",
       "exact": true,
       "when": "24 Oct 2026",
-      "summary": "Three-class sentiment over Moroccan, Egyptian, Jordanian and Saudi Arabic. MARBERTv2 was the strongest backbone.",
+      "summary": "We classified sentiment into three classes across Moroccan, Egyptian, Jordanian and Saudi Arabic, and MARBERTv2 proved our strongest backbone.",
       "logo": "/logos/namaa.png",
       "link": "https://aclanthology.org/2026.arabicnlp-sharedtasks.181/",
       "big": {
@@ -1219,7 +1176,7 @@
       "date": "2026-10-24",
       "exact": true,
       "when": "24 Oct 2026",
-      "summary": "Detects hallucinations in Arabic answers with a cross-encoder. Third of seven teams.",
+      "summary": "We scored whether Arabic answers contain hallucinations using a cross-encoder, and that system placed third of seven teams in the shared task.",
       "logo": "/logos/namaa.png",
       "link": "https://aclanthology.org/2026.arabicnlp-sharedtasks.141/",
       "big": {
@@ -1235,7 +1192,7 @@
       "date": "2026-10-24",
       "exact": true,
       "when": "24 Oct 2026",
-      "summary": "Retrieves examples for frozen LLMs and takes a majority vote across three. Third on Track 1, seventh on Track 2.",
+      "summary": "We retrieved examples for frozen LLMs and took a majority vote across three of them, which placed us third on Track 1 and seventh on Track 2.",
       "logo": "/logos/namaa.png",
       "link": "https://aclanthology.org/2026.arabicnlp-sharedtasks.74/",
       "big": {
@@ -1251,12 +1208,13 @@
       "date": "2026-11-01",
       "exact": false,
       "when": "Nov 2026 to present",
-      "summary": "Checks whether CT scan benchmarks miss findings that reports leave out, and re-tests AI models more fairly.",
+      "summary": "I joined SMAIL as a research fellow to check whether CT scan benchmarks miss findings that reports leave out, and to re-test AI models fairly.",
       "logo": "/logos/smail.png",
       "link": "https://smail.org.sa/",
       "big": {
         "value": "Nov 2026",
-        "label": "Research fellow at SMAIL"
+        "label": "Research fellow at SMAIL",
+        "placeholder": true
       }
     },
     {
@@ -1267,12 +1225,12 @@
       "date": "2026-11-03",
       "exact": true,
       "when": "3 Nov 2026",
-      "summary": "Day one of Athar, the club's three-day research program in Makkah: students pick problems and form their teams.",
+      "summary": "Athar, the R&D Club's three-day research program in Makkah, opened at Wadi Makkah Technology, where students picked problems and formed teams.",
       "logo": "/logos/athar.png",
       "link": "https://athar.rdcuqu.club/",
       "big": {
         "value": "3",
-        "label": "days, 3 to 5 Nov, 1 to 4 pm"
+        "label": "days of research, teams and judging"
       }
     },
     {
@@ -1283,7 +1241,7 @@
       "date": "2026-11-05",
       "exact": true,
       "when": "5 Nov 2026",
-      "summary": "Teams presented their projects to the faculty judges. The winner scored 77.57; the Athar site had 1,426 visits.",
+      "summary": "On the last day of Athar the teams presented to faculty judges, the winning team scored 77.57, and the Athar website had reached 1,426 visits.",
       "logo": "/logos/athar.png",
       "link": "https://athar.rdcuqu.club/",
       "big": {
@@ -1299,7 +1257,7 @@
       "date": "2026-11-16",
       "exact": true,
       "when": "16 Nov 2026, folder created",
-      "summary": "The landing page of WarfaRisk, which shows a warfarin dose and how far to trust it, open at warfarisk.com.",
+      "summary": "The WarfaRisk landing page went live at warfarisk.com, showing a warfarin dose for each patient and how far that dose can actually be trusted.",
       "logo": "/logos/alfaisal.png",
       "link": "https://warfarisk.com/",
       "big": {
@@ -1315,7 +1273,7 @@
       "date": "2026-11-22",
       "exact": true,
       "when": "22 to 23 Nov 2026",
-      "summary": "Two days from zero to Grover's search for the cheapest desalination pump schedule. We checked it against all 32 plans.",
+      "summary": "In two days at Qiskit Fall Fest we went from zero to Grover's search for the cheapest desalination pump schedule, checked against all 32 plans.",
       "logo": "/logos/qiskit-fall-fest.png",
       "link": null,
       "big": {
@@ -1331,7 +1289,7 @@
       "date": "2026-11-22",
       "exact": true,
       "when": "22 Nov 2026, first commit",
-      "summary": "A free 3D game that teaches Grover's quantum search: when should a desalination plant run its pumps to pay the least? It is simulated, and says so.",
+      "summary": "We built Quantum Water, a free, simulated 3D game that teaches Grover's search by asking when a desalination plant should best run its pumps.",
       "logo": "/logos/academy32.png",
       "link": "https://quantumwater.hsnb.site/",
       "big": {
@@ -1347,7 +1305,7 @@
       "date": "2026-12-13",
       "exact": true,
       "when": "13 Dec 2026, planned",
-      "summary": "The 16-week internship ends on this date, counted from the start date in the approval letter.",
+      "summary": "My 16-week internship at KACST ends here, closing out the VR study on motion sickness that I first joined back in August as a research engineer.",
       "logo": "/logos/kacst.png",
       "link": null,
       "big": {
@@ -1363,7 +1321,7 @@
       "date": "2027-06-01",
       "exact": false,
       "when": "Jun 2027, expected",
-      "summary": "Finishing the B.S. in Software Engineering, with First Honors so far.",
+      "summary": "I am finishing the B.S. in Software Engineering at Umm Al-Qura University, with First Honors in every year so far and a 3.86 GPA to show for it.",
       "logo": "/logos/uqu.png",
       "link": null,
       "big": {

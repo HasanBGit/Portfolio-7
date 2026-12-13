@@ -2,10 +2,10 @@
   "name": "portfolio-stars",
   "private": true,
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
-    "db:init": "wrangler d1 execute portfolio-stars --file=schema.sql",
-    "db:init:local": "wrangler d1 execute portfolio-stars --local --file=schema.sql"
+    "dev": "wrangler dev --config ./wrangler.toml",
+    "deploy": "wrangler deploy --config ./wrangler.toml",
+    "db:init": "wrangler d1 --config ./wrangler.toml execute portfolio-stars --file=schema.sql",
+    "db:init:local": "wrangler d1 --config ./wrangler.toml execute portfolio-stars --local --file=schema.sql"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250101.0",

@@ -19,9 +19,9 @@ export default function BookButton({ className = '' }: { className?: string }) {
       data-cal-namespace="30min"
       data-cal-link={CAL_LINK}
       data-cal-config='{"layout":"month_view"}'
-      className={`inline-flex min-h-12 items-center justify-center rounded-full bg-ink px-5 text-sm font-medium text-ground transition-transform duration-150 active:translate-y-px ${className}`}
+      className={`inline-flex min-h-12 items-center justify-center rounded-full bg-ink px-6 text-sm font-medium text-white hover:bg-zinc-700 transition-transform duration-150 active:translate-y-px ${className}`}
     >
-      Pick a time
+      Book a 30-minute call
     </button>
   )
 }
