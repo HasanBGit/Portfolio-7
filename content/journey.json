@@ -750,22 +750,6 @@
       }
     },
     {
-      "id": "mawhub",
-      "track": "experience",
-      "title": "AI engineer",
-      "org": "MawHub",
-      "date": "2026-06-30",
-      "exact": true,
-      "when": "30 Jun 2026, earliest file",
-      "summary": "At MawHub I built Maw, a recruiter agent, and a search over 400,000 CVs that uses no embeddings yet reaches an nDCG@10 of 0.81 in 1.4 seconds.",
-      "logo": "/logos/mawhub.png",
-      "link": null,
-      "big": {
-        "value": "400K",
-        "label": "CVs searched in 1.4 s"
-      }
-    },
-    {
       "id": "lucidya-end",
       "track": "experience",
       "title": "Finished at Lucidya",
@@ -894,6 +878,22 @@
       }
     },
     {
+      "id": "mawhub",
+      "track": "experience",
+      "title": "AI engineer",
+      "org": "MawHub",
+      "date": "2026-08-01",
+      "exact": false,
+      "when": "Aug 2026",
+      "summary": "At MawHub I built Maw, a recruiter agent, and a search over 400,000 CVs that uses no embeddings yet reaches an nDCG@10 of 0.81 in 1.4 seconds.",
+      "logo": "/logos/mawhub.png",
+      "link": null,
+      "big": {
+        "value": "400K",
+        "label": "CVs searched in 1.4 s"
+      }
+    },
+    {
       "id": "namaa-board",
       "track": "experience",
       "title": "Board member and research team lead",
@@ -977,12 +977,12 @@
     {
       "id": "kacst",
       "track": "experience",
-      "title": "Research engineer",
+      "title": "AI engineer",
       "org": "KACST",
       "date": "2026-08-23",
       "exact": true,
       "when": "23 Aug 2026",
-      "summary": "At KACST I work on a VR study to reduce motion sickness, linking eye tracking and sensors to Unity with a gaze-based effect narrowing the view.",
+      "summary": "At KACST I work as an AI engineer on a VR study to reduce motion sickness, linking eye tracking and sensors to Unity with a gaze-based effect narrowing the view.",
       "logo": "/logos/kacst.png",
       "link": null,
       "big": {
@@ -1046,7 +1046,7 @@
       "date": "2026-10-01",
       "exact": false,
       "when": "Oct 2026 to present",
-      "summary": "After four months as an AI engineer I became acting Tech Lead, so I now approve every pull request, keep eight interns on task and own releases.",
+      "summary": "After two months as an AI engineer I became acting Tech Lead, so I now approve every pull request, keep eight interns on task and own releases.",
       "logo": "/logos/mawhub.png",
       "link": null,
       "big": {
@@ -1201,23 +1201,6 @@
       }
     },
     {
-      "id": "smail-fellow",
-      "track": "experience",
-      "title": "Research fellow",
-      "org": "Specialized Med AI Lab (SMAIL)",
-      "date": "2026-11-01",
-      "exact": false,
-      "when": "Nov 2026 to present",
-      "summary": "I joined SMAIL as a research fellow to check whether CT scan benchmarks miss findings that reports leave out, and to re-test AI models fairly.",
-      "logo": "/logos/smail.png",
-      "link": "https://smail.org.sa/",
-      "big": {
-        "value": "Nov 2026",
-        "label": "Research fellow at SMAIL",
-        "placeholder": true
-      }
-    },
-    {
       "id": "athar-start",
       "track": "events",
       "title": "Athar begins: teams form",
@@ -1298,6 +1281,54 @@
       }
     },
     {
+      "id": "smail-fellow",
+      "track": "experience",
+      "title": "Research fellow",
+      "org": "Specialized Med AI Lab (SMAIL)",
+      "date": "2026-12-01",
+      "exact": true,
+      "when": "1 Dec 2026 to present",
+      "summary": "SMAIL picked me as one of 25 students from 232 applicants for its third cohort. For six months I check whether CT scan benchmarks miss findings that reports leave out, and re-test AI models fairly.",
+      "logo": "/logos/smail.png",
+      "link": "https://smail.org.sa/",
+      "big": {
+        "value": "25",
+        "label": "chosen from 232 applicants"
+      }
+    },
+    {
+      "id": "yaqeen-agentx",
+      "track": "projects",
+      "title": "Yaqeen at AgentX Riyadh 2026",
+      "org": "AgentX Riyadh 2026, Zid challenge",
+      "date": "2026-12-01",
+      "exact": false,
+      "when": "Dec 2026",
+      "summary": "With a team of four I built Yaqeen for Zid's payments challenge: it links stores, owners and bank accounts to flag risky merchant payouts, and a person makes the final call. I built the fraud models and tested them on over a million simulated orders.",
+      "logo": null,
+      "link": "https://yaqeen.money/",
+      "big": {
+        "value": "36",
+        "label": "teams in the in-person final"
+      }
+    },
+    {
+      "id": "fatima-fellow",
+      "track": "experience",
+      "title": "Fatima Fellowship, speech-to-speech translation",
+      "org": "Fatima Fellowship, Fall 2026",
+      "date": "2026-12-03",
+      "exact": true,
+      "when": "3 Dec 2026 to present",
+      "summary": "The Fatima Fellowship picked me as one of 50 fellows from 912 applications for its first fall cohort. I joined a research team that builds datasets and models for speech-to-speech translation, and I bring Arabic and dialect evaluation to it.",
+      "logo": "/logos/fatima.png",
+      "link": null,
+      "big": {
+        "value": "50",
+        "label": "fellows picked from 912 applications"
+      }
+    },
+    {
       "id": "kacst-end",
       "track": "experience",
       "title": "KACST internship ends",
@@ -1305,7 +1336,7 @@
       "date": "2026-12-13",
       "exact": true,
       "when": "13 Dec 2026, planned",
-      "summary": "My 16-week internship at KACST ends here, closing out the VR study on motion sickness that I first joined back in August as a research engineer.",
+      "summary": "My 16-week internship at KACST ends here, closing out the VR study on motion sickness that I first joined back in August as an AI engineer.",
       "logo": "/logos/kacst.png",
       "link": null,
       "big": {
