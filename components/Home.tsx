@@ -168,7 +168,7 @@ const CARD_LIST: Card[] = [
     id: 'lucidflow',
     logo: '/logos/lucidya.png',
     title: 'LucidFlow and Ask LuQua',
-    when: 'Nov 2025 - Jun 2026 · Lucidya',
+    when: 'Nov 2025 - May 2026 · Lucidya',
     what: "Lucidya's engineering platform. Inside it I built Ask LuQua, which answers engineers' questions from Confluence and the code and cites its sources.",
     metrics: [
       { value: '130+', label: 'engineers use LucidFlow' },

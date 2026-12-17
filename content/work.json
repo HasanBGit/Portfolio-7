@@ -50,7 +50,7 @@
       "tag": "Public game",
       "logo": "/logos/alfaisal.png",
       "what": "A game that tests how well AI image models show Saudi culture, ranked by the votes of players.",
-      "part": "I led it at the Alfaisal AI Center and built the platform.",
+      "part": "I built and ran it at the Alfaisal AI Center.",
       "metric": {
         "value": "10",
         "label": "image models ranked"
@@ -69,7 +69,7 @@
       "tag": "Research tool",
       "logo": "/logos/alfaisal.png",
       "what": "Suggests a warfarin dose with a range around it, so doctors see how far to trust it.",
-      "part": "I led the dosing work and am first author of both papers.",
+      "part": "I am first author of both papers.",
       "metric": {
         "value": "89.8%",
         "label": "true doses inside the range"
@@ -125,7 +125,7 @@
       "tag": "Public website",
       "logo": "/logos/haakkim.png",
       "what": "Anyone can vote between two anonymous Arabic AI answers, and the votes rank which models work best.",
-      "part": "I led it from the first literature review to the live leaderboard.",
+      "part": "I built it from the first literature review to the live leaderboard.",
       "metric": {
         "value": "67",
         "label": "Arabic AI models ranked"
@@ -183,7 +183,7 @@
     {
       "id": "qow",
       "title": "LucidFlow",
-      "tag": "Lucidya, finished Jun 2026",
+      "tag": "Lucidya, finished May 2026",
       "logo": "/logos/lucidya.png",
       "what": "Lucidya's engineering platform: team KPIs, risky pull request flags, onboarding and two AI tools, all in one place.",
       "part": "Six of us built seven tools in six months. I worked across it.",
@@ -382,7 +382,7 @@
       "logo": "/logos/kacst.png",
       "role": "AI engineer, intern",
       "when": "Aug to Dec 2026",
-      "line": "A VR study to reduce motion sickness. I showed it to more than ten visiting groups.",
+      "line": "Built a new simulated environment and a user-comfort effect with GPU shaders. I showed it to more than ten visiting groups.",
       "now": false
     },
     {
@@ -413,7 +413,7 @@
       "org": "King Khalid University",
       "logo": "/logos/kku.png",
       "role": "Research fellow",
-      "when": "Jul to Aug 2026",
+      "when": "Jul to Sep 2026",
       "line": "Designed Sarab with my team, a benchmark that shows why vision-language models make things up about Arab content.",
       "now": false
     },
@@ -421,15 +421,15 @@
       "org": "Alfaisal AI Center",
       "logo": "/logos/alfaisal.png",
       "role": "Undergraduate research fellow",
-      "when": "Jun to Aug 2026",
-      "line": "Led Asalah and WarfaRisk, with two first-author journal papers published in October 2026.",
+      "when": "Jun to Sep 2026",
+      "line": "Built and ran Asalah. First author of WarfaRisk, with two journal papers published in October 2026.",
       "now": false
     },
     {
       "org": "Lucidya",
       "logo": "/logos/lucidya.png",
       "role": "AI engineer, intern",
-      "when": "Nov 2025 to Jun 2026",
+      "when": "Nov 2025 to May 2026",
       "line": "Built LuQua and the Doc Agent inside LucidFlow, our graduation project, and worked across the platform.",
       "now": false
     },
@@ -438,7 +438,7 @@
       "logo": "/logos/uqu.png",
       "role": "Research assistant",
       "when": "Oct 2025 to May 2026",
-      "line": "Led Haakkim from the first literature review and co-wrote its IEEE Access paper.",
+      "line": "Built Haakkim from the first literature review and co-wrote its IEEE Access paper.",
       "now": false
     },
     {

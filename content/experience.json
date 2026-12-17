@@ -112,9 +112,9 @@
           "start": "Jun 2026",
           "end": "Sep 2026",
           "points": [
-            "I led Asalah: 10 image models, 142 Saudi cultural photos and 2,840 generated images, ranked by skill-weighted votes. I built it as a public platform (Django REST, React, PostgreSQL).",
-            "I led the WarfaRisk dosing work on 6,037 patients. Its ranges held the true dose 89.8% of the time, against 24.9% for a deep ensemble.",
-            "I am first author of two MDPI papers from it, both published in Oct 2026, and Al Arabiya covered WarfaRisk."
+            "I built and ran Asalah, a public platform (Django REST, React, PostgreSQL): 10 image models, 142 Saudi cultural photos and 1,420 generated images, ranked by skill-weighted votes.",
+            "I am first author of WarfaRisk, a dosing study on 6,037 patients. Its ranges held the true dose 89.8% of the time, against 24.9% for a deep ensemble.",
+            "Both MDPI papers from it were published in Oct 2026, and Al Arabiya covered WarfaRisk."
           ],
           "links": [
             {
@@ -136,7 +136,7 @@
         {
           "role": "AI engineer, intern",
           "start": "Nov 2025",
-          "end": "Jun 2026",
+          "end": "May 2026",
           "points": [
             "I built Ask LuQua, an agentic RAG system over Confluence and the codebase. It is in production and 130+ engineers at Lucidya use it.",
             "It finds code through a graph of the code's structure and hybrid search, and every streamed answer goes through citation checks and quality scoring. Our multi-agent docs pipeline cut writing a repository's docs from a day to 5 to 10 minutes.",
@@ -161,7 +161,7 @@
           "start": "Oct 2025",
           "end": "May 2026",
           "points": [
-            "I led Haakkim end to end, from data collection and annotation guidelines to the public leaderboard for Arabic LLMs.",
+            "I built Haakkim end to end, from data collection and annotation guidelines to the public leaderboard for Arabic LLMs.",
             "I collected 1,134 human-preference battles across 67 LLMs and 11 Arabic varieties, and built the Django REST and PostgreSQL backend.",
             "I built the Bradley-Terry ranking with weighted sampling and bootstrap confidence intervals, and co-wrote the IEEE Access paper."
           ],
