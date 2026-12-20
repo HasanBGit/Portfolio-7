@@ -1345,6 +1345,23 @@
       }
     },
     {
+      "id": "dal-academy",
+      "track": "education",
+      "title": "Selected for Dal Academy",
+      "org": "Dal Academy",
+      "date": "2026-12-20",
+      "exact": true,
+      "when": "20 Dec 2026",
+      "summary": "Dal Academy selected me for its program in AI engineering and data science, with industry experts and real-world projects. Its top participants can join Google's Advanced Solutions Lab in Silicon Valley.",
+      "logo": "/logos/dal.png",
+      "link": null,
+      "big": {
+        "value": "Dec 2026",
+        "label": "Selected for Dal Academy",
+        "placeholder": true
+      }
+    },
+    {
       "id": "uqu-graduation",
       "track": "education",
       "title": "Graduation, expected",
