@@ -1,5 +1,5 @@
 {
-  "_sources": "Dates and numbers come from Master-Resume.tex, Profile.md, the LinkedIn profile pasted by Hassan, arXiv (published 2025-08-19), the AIREA press release (final 15 Jul 2026), the KACST approval letter, the Alfaisal training plan, the UNESCO GFEAI schedule (14 to 17 Sep 2026) and the creation dates of files in the Work folders. exact:false means only the month (or an estimate) is on file.",
+  "_sources": "Dates and numbers come from Master-Resume.tex, Profile.md, the LinkedIn profile pasted by Hassan, arXiv (published 2025-08-19), the AIREA press release (final 15 Jul 2026), the KACST approval letter, the Alfaisal training plan, the UNESCO GFEAI schedule (14 to 17 Sep 2026) and the creation dates of files in the Work folders. exact:false means only the month (or an estimate) is on file. The KACST end date follows the UQU training letter, and the Dal Academy, ICAIRE, AWS, KAUST WEP and AL-YAMAMA stops follow their own emails and certificates.",
   "headline": [
     {
       "group": "Research",
@@ -232,6 +232,38 @@
       }
     },
     {
+      "id": "aws-ai-practitioner",
+      "track": "education",
+      "title": "AWS Certified AI Practitioner",
+      "org": "Amazon Web Services",
+      "date": "2025-05-26",
+      "exact": true,
+      "when": "26 May 2025",
+      "summary": "I passed the AWS Certified AI Practitioner exam, and the certification is valid until May 2028.",
+      "logo": null,
+      "link": null,
+      "big": {
+        "value": "2028",
+        "label": "certification valid until"
+      }
+    },
+    {
+      "id": "alyamama-hajj-1446",
+      "track": "experience",
+      "title": "Station platform staff, Holy Sites train",
+      "org": "AL-YAMAMA, with Saudi Arabia Railways",
+      "date": "2025-06-01",
+      "exact": false,
+      "when": "Jun 2025, Hajj 1446",
+      "summary": "During Hajj 1446 I worked on the platform of the Holy Sites train with the crowd management team, and the High Committee of Hajj thanked us for serving the pilgrims.",
+      "logo": "/logos/alyamama.png",
+      "link": null,
+      "big": {
+        "value": "1446",
+        "label": "Hajj season on the train platform"
+      }
+    },
+    {
       "id": "smart-methods",
       "track": "experience",
       "title": "AI and robotics engineer",
@@ -461,6 +493,22 @@
       }
     },
     {
+      "id": "kaust-wep",
+      "track": "education",
+      "title": "Winter Enrichment Program (WEP) 2026",
+      "org": "KAUST",
+      "date": "2026-01-13",
+      "exact": true,
+      "when": "13 to 22 Jan 2026",
+      "summary": "I spent ten days on the KAUST campus for its Winter Enrichment Program and came back with the WEP 2026 certificate.",
+      "logo": "/logos/kaust.png",
+      "link": null,
+      "big": {
+        "value": "10",
+        "label": "days at KAUST"
+      }
+    },
+    {
       "id": "namaa-joined",
       "track": "experience",
       "title": "Joined NAMAA as a researcher",
@@ -651,6 +699,22 @@
       "big": {
         "value": "3,815",
         "label": "site visits, 1,426 from Athar"
+      }
+    },
+    {
+      "id": "alyamama-hajj-1447",
+      "track": "experience",
+      "title": "Back on the Holy Sites train",
+      "org": "AL-YAMAMA, with Saudi Arabia Railways",
+      "date": "2026-05-20",
+      "exact": false,
+      "when": "May 2026, Hajj 1447",
+      "summary": "I went back to the same platform job for Hajj 1447 and served the pilgrims for a second season.",
+      "logo": "/logos/alyamama.png",
+      "link": null,
+      "big": {
+        "value": "2",
+        "label": "Hajj seasons served"
       }
     },
     {
@@ -887,7 +951,7 @@
       "when": "Aug 2026",
       "summary": "At MawHub I built Maw, a recruiter agent, and a search over 400,000 CVs that uses no embeddings yet reaches an nDCG@10 of 0.81 in 1.4 seconds.",
       "logo": "/logos/mawhub.png",
-      "link": null,
+      "link": "https://team.mawhub.io/",
       "big": {
         "value": "400K",
         "label": "CVs searched in 1.4 s"
@@ -903,7 +967,7 @@
       "when": "Aug 2026 to present",
       "summary": "NAMAA promoted me to its board to lead the research team, which wrote seven shared-task papers in 2026, and to set its own Arabic NLP agenda.",
       "logo": "/logos/namaa.png",
-      "link": null,
+      "link": "https://www.namaa.space/team",
       "big": {
         "value": "7",
         "label": "papers in 2026"
@@ -1048,7 +1112,7 @@
       "when": "Oct 2026 to present",
       "summary": "After two months as an AI engineer I became acting Tech Lead, so I now approve every pull request, keep eight interns on task and own releases.",
       "logo": "/logos/mawhub.png",
-      "link": null,
+      "link": "https://team.mawhub.io/",
       "big": {
         "value": "8",
         "label": "interns led"
@@ -1313,6 +1377,23 @@
       }
     },
     {
+      "id": "icaire-proposal",
+      "track": "experience",
+      "title": "ICAIRE accepted my research proposal",
+      "org": "ICAIRE, under the auspices of UNESCO",
+      "date": "2026-12-02",
+      "exact": true,
+      "when": "2 Dec 2026",
+      "summary": "ICAIRE accepted my proposal, Does Agent Safety Hold in Arabic?, on how retrieval and long conversations weaken the safety of Arabic AI agents, and opened a paper workspace for it.",
+      "logo": "/logos/icaire.png",
+      "link": null,
+      "big": {
+        "value": "Dec 2026",
+        "label": "Proposal accepted",
+        "placeholder": true
+      }
+    },
+    {
       "id": "fatima-fellow",
       "track": "experience",
       "title": "Fatima Fellowship, speech-to-speech translation",
@@ -1333,9 +1414,9 @@
       "track": "experience",
       "title": "Finished the KACST internship",
       "org": "KACST",
-      "date": "2026-12-13",
+      "date": "2026-12-10",
       "exact": true,
-      "when": "13 Dec 2026",
+      "when": "10 Dec 2026",
       "summary": "My 16-week internship at KACST ended here, closing out the user-comfort study I joined in August as an AI engineer.",
       "logo": "/logos/kacst.png",
       "link": null,
@@ -1349,9 +1430,9 @@
       "track": "education",
       "title": "Selected for Dal Academy",
       "org": "Dal Academy",
-      "date": "2026-12-20",
+      "date": "2026-12-15",
       "exact": true,
-      "when": "20 Dec 2026",
+      "when": "15 Dec 2026",
       "summary": "Dal Academy selected me for its program in AI engineering and data science, with industry experts and real-world projects. Its top participants can join Google's Advanced Solutions Lab in Silicon Valley.",
       "logo": "/logos/dal.png",
       "link": null,
